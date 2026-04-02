@@ -1,0 +1,120 @@
+{
+  "settings": {
+    "default_project_name": "UGC Host Replacement Engine",
+    "default_platform": "tiktok",
+    "default_language": "id-ID",
+    "default_character_id": "char_host_stacy_front",
+    "default_device_id": "device_phone_generic_black_01",
+    "default_logo_id": "brand_logo_placeholder",
+    "default_voice_id": "voice_female_warm_id_01",
+    "default_style_id": "style_ugc_clean_high_trust"
+  },
+  "platform_defaults": {
+    "tiktok": {
+      "aspect_ratio": "9:16",
+      "framing": "vertical 9:16",
+      "lighting": "natural daylight with clean contrast",
+      "target_duration_sec": 30
+    },
+    "reels": {
+      "aspect_ratio": "9:16",
+      "framing": "vertical 9:16",
+      "lighting": "soft natural daylight",
+      "target_duration_sec": 30
+    },
+    "shorts": {
+      "aspect_ratio": "9:16",
+      "framing": "vertical 9:16",
+      "lighting": "clean neutral daylight",
+      "target_duration_sec": 35
+    }
+  },
+  "style_presets": {
+    "style_ugc_clean_high_trust": {
+      "label": "UGC Clean High Trust",
+      "prompt_suffix": "realistic UGC creator ad style, modern social media aesthetic, clean trustworthy conversion-focused composition"
+    }
+  },
+  "voice_presets": {
+    "voice_female_warm_id_01": {
+      "label": "Warm Female Indonesian VO",
+      "language": "id-ID",
+      "tone": "warm, confident, creator-style",
+      "delivery": "clear spoken Indonesian with social ad pacing"
+    }
+  },
+  "assets": [
+    {
+      "id": "char_host_stacy_front",
+      "type": "character",
+      "file": "char_Stacy_front.jpeg",
+      "label": "Stacy Front Reference",
+      "description": "A confident young female UGC creator, front-facing, realistic styling, suitable as the main host identity reference",
+      "tags": ["character", "stacy", "front", "host"],
+      "must_preserve": ["face identity", "hair color", "creator vibe", "age range"],
+      "can_vary": ["gesture", "camera angle", "micro-expression"],
+      "forbidden": ["dramatic costume changes", "different face identity"],
+      "reference_priority": 10
+    },
+    {
+      "id": "char_host_stacy_closeup",
+      "type": "character",
+      "file": "char_Stacy_closeup.jpeg",
+      "label": "Stacy Closeup Reference",
+      "description": "Close-up reference of Stacy for tighter talking-head framing consistency",
+      "tags": ["character", "stacy", "closeup", "host"],
+      "must_preserve": ["face identity", "skin tone", "creator vibe"],
+      "can_vary": ["expression", "micro head tilt"],
+      "forbidden": ["face distortion", "heavy makeup shift"],
+      "reference_priority": 9
+    },
+    {
+      "id": "char_host_stacy_side",
+      "type": "character",
+      "file": "char_Stacy_side.jpeg",
+      "label": "Stacy Side Reference",
+      "description": "Side-angle reference of Stacy for scene variation while preserving identity",
+      "tags": ["character", "stacy", "side", "host"],
+      "must_preserve": ["face identity", "hair shape", "wardrobe category"],
+      "can_vary": ["angle", "pose"],
+      "forbidden": ["profile distortion", "identity drift"],
+      "reference_priority": 8
+    },
+    {
+      "id": "char_host_stacy_fullshot",
+      "type": "character",
+      "file": "char_Stacy_fullshot.jpeg",
+      "label": "Stacy Fullshot Reference",
+      "description": "Full-body reference of Stacy for wider creator-style shots and support b-roll",
+      "tags": ["character", "stacy", "fullshot", "host"],
+      "must_preserve": ["body proportion", "wardrobe family", "creator persona"],
+      "can_vary": ["stance", "hand placement"],
+      "forbidden": ["wrong wardrobe category", "stylized anatomy"],
+      "reference_priority": 7
+    },
+    {
+      "id": "device_phone_generic_black_01",
+      "type": "device",
+      "file": "char_Stacy_front.jpeg",
+      "label": "Generic Black Phone Placeholder",
+      "description": "A black smartphone used as a required prop placeholder until a dedicated device pack is added",
+      "tags": ["device", "phone", "placeholder"],
+      "must_preserve": ["phone form factor", "black finish"],
+      "can_vary": ["screen angle"],
+      "forbidden": ["tablet proportions", "deformed phone"],
+      "reference_priority": 3
+    },
+    {
+      "id": "brand_logo_placeholder",
+      "type": "logo",
+      "file": "char_Stacy_front.jpeg",
+      "label": "Brand Logo Placeholder",
+      "description": "Temporary brand logo placeholder for planning and overlay instructions before real logo assets are added",
+      "tags": ["logo", "placeholder", "brand"],
+      "must_preserve": ["safe placement intent"],
+      "can_vary": ["scale"],
+      "forbidden": ["fake unreadable logo", "distorted logo proportions"],
+      "reference_priority": 1
+    }
+  ]
+}

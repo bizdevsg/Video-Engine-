@@ -1,0 +1,71 @@
+[
+  {
+    "scene_id": "scene_01",
+    "order": 1,
+    "purpose": "hook",
+    "narration_text": "Kalau bikin sistem yang dari satu prompt bisa generate script, scene brief, image prompt, video, kenapa masih produksi konten dengan workflow manual yang makan waktu?",
+    "scene_brief": "Open with a creator-style first frame that immediately states the pain. Narration: Kalau bikin sistem yang dari satu prompt bisa generate script, scene brief, image prompt, video, kenapa masih produksi konten dengan workflow manual yang makan waktu?",
+    "duration_target_sec": 6.9,
+    "primary_shot_type": "talking_head_phone_style",
+    "asset_priority": [
+      "char_host_stacy_front"
+    ],
+    "platform_framing": "vertical 9:16"
+  },
+  {
+    "scene_id": "scene_02",
+    "order": 2,
+    "purpose": "pain_point",
+    "narration_text": "Tim marketing sering kehabisan waktu karena harus nulis script, syuting host, revisi visual, lalu sinkronin voice over satu per satu.",
+    "scene_brief": "Show manual production friction in a believable creator setup. Narration: Tim marketing sering kehabisan waktu karena harus nulis script, syuting host, revisi visual, lalu sinkronin voice over satu per satu.",
+    "duration_target_sec": 5.6,
+    "primary_shot_type": "talking_head_confessional",
+    "asset_priority": [
+      "char_host_stacy_front"
+    ],
+    "platform_framing": "vertical 9:16"
+  },
+  {
+    "scene_id": "scene_03",
+    "order": 3,
+    "purpose": "solution",
+    "narration_text": "Sekarang semuanya bisa dirangkai dari satu prompt: sistem menyusun script, memecah jadi scene, bikin brief visual, dan menyiapkan prompt image serta video yang konsisten.",
+    "scene_brief": "Show the automation flow replacing manual content production work. Narration: Sekarang semuanya bisa dirangkai dari satu prompt: sistem menyusun script, memecah jadi scene, bikin brief visual, dan menyiapkan prompt image serta video yang konsisten.",
+    "duration_target_sec": 6.7,
+    "primary_shot_type": "device_demo_talking_head",
+    "asset_priority": [
+      "char_host_stacy_front",
+      "device_phone_generic_black_01"
+    ],
+    "platform_framing": "vertical 9:16"
+  },
+  {
+    "scene_id": "scene_04",
+    "order": 4,
+    "purpose": "proof",
+    "narration_text": "Asset karakter, style, dan brand rules dijaga tetap konsisten supaya setiap scene tetap terasa seperti satu creator yang sama.",
+    "scene_brief": "Reinforce consistency across script, visuals, and voice. Narration: Asset karakter, style, dan brand rules dijaga tetap konsisten supaya setiap scene tetap terasa seperti satu creator yang sama.",
+    "duration_target_sec": 5.3,
+    "primary_shot_type": "creator_explainer_with_cutaways",
+    "asset_priority": [
+      "char_host_stacy_front",
+      "device_phone_generic_black_01"
+    ],
+    "platform_framing": "vertical 9:16"
+  },
+  {
+    "scene_id": "scene_05",
+    "order": 5,
+    "purpose": "cta",
+    "narration_text": "Tinggal masukkan brief campaign, lalu engine ini siapkan materi produksi yang siap diteruskan ke generator image, video, dan voice over.",
+    "scene_brief": "Close with a creator-style direct invitation to use the engine. Narration: Tinggal masukkan brief campaign, lalu engine ini siapkan materi produksi yang siap diteruskan ke generator image, video, dan voice over.",
+    "duration_target_sec": 5.5,
+    "primary_shot_type": "direct_to_camera_cta",
+    "asset_priority": [
+      "char_host_stacy_front",
+      "device_phone_generic_black_01",
+      "brand_logo_placeholder"
+    ],
+    "platform_framing": "vertical 9:16"
+  }
+]
