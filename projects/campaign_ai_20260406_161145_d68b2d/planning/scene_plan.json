@@ -1,0 +1,71 @@
+[
+  {
+    "scene_id": "scene_01",
+    "order": 1,
+    "purpose": "hook",
+    "narration_text": "Hook kamu di sini.",
+    "scene_brief": "Open with a creator-style first frame that immediately states the pain. Narration: Hook kamu di sini.",
+    "duration_target_sec": 6.0,
+    "primary_shot_type": "talking_head_phone_style",
+    "asset_priority": [
+      "char_host_stacy_front"
+    ],
+    "platform_framing": "vertical 9:16"
+  },
+  {
+    "scene_id": "scene_02",
+    "order": 2,
+    "purpose": "pain_point",
+    "narration_text": "Pain point kamu di sini.",
+    "scene_brief": "Show manual production friction in a believable creator setup. Narration: Pain point kamu di sini.",
+    "duration_target_sec": 6.0,
+    "primary_shot_type": "talking_head_confessional",
+    "asset_priority": [
+      "char_host_stacy_front"
+    ],
+    "platform_framing": "vertical 9:16"
+  },
+  {
+    "scene_id": "scene_03",
+    "order": 3,
+    "purpose": "solution",
+    "narration_text": "Solusinya di sini.",
+    "scene_brief": "Show the automation flow replacing manual content production work. Narration: Solusinya di sini.",
+    "duration_target_sec": 6.0,
+    "primary_shot_type": "device_demo_talking_head",
+    "asset_priority": [
+      "char_host_stacy_front",
+      "device_phone_generic_black_01"
+    ],
+    "platform_framing": "vertical 9:16"
+  },
+  {
+    "scene_id": "scene_04",
+    "order": 4,
+    "purpose": "proof",
+    "narration_text": "Proof di sini.",
+    "scene_brief": "Reinforce consistency across script, visuals, and voice. Narration: Proof di sini.",
+    "duration_target_sec": 6.0,
+    "primary_shot_type": "creator_explainer_with_cutaways",
+    "asset_priority": [
+      "char_host_stacy_front",
+      "device_phone_generic_black_01"
+    ],
+    "platform_framing": "vertical 9:16"
+  },
+  {
+    "scene_id": "scene_05",
+    "order": 5,
+    "purpose": "cta",
+    "narration_text": "CTA di sini.",
+    "scene_brief": "Close with a creator-style direct invitation to use the engine. Narration: CTA di sini.",
+    "duration_target_sec": 6.0,
+    "primary_shot_type": "direct_to_camera_cta",
+    "asset_priority": [
+      "char_host_stacy_front",
+      "device_phone_generic_black_01",
+      "brand_logo_placeholder"
+    ],
+    "platform_framing": "vertical 9:16"
+  }
+]

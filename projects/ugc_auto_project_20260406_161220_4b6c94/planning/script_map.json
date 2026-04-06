@@ -1,0 +1,71 @@
+{
+  "script_text": "Kalau iklan ai untuk bisnis kuliner, kenapa masih produksi konten dengan workflow manual yang makan waktu?\nTim marketing sering kehabisan waktu karena harus nulis script, syuting host, revisi visual, lalu sinkronin voice over satu per satu.\nSekarang semuanya bisa dirangkai dari satu prompt: sistem menyusun script, memecah jadi scene, bikin brief visual, dan menyiapkan prompt image serta video yang konsisten.\nAsset karakter, style, dan brand rules dijaga tetap konsisten supaya setiap scene tetap terasa seperti satu creator yang sama.\nTinggal masukkan brief campaign, lalu engine ini siapkan materi produksi yang siap diteruskan ke generator image, video, dan voice over.",
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "order": 1,
+      "text": "Kalau iklan ai untuk bisnis kuliner, kenapa masih produksi konten dengan workflow manual yang makan waktu?",
+      "intent": "hook",
+      "emphasis_words": [
+        "produksi",
+        "workflow",
+        "kuliner"
+      ],
+      "pause_after_ms": 300,
+      "estimated_duration_sec": 6.4
+    },
+    {
+      "beat_id": "beat_02",
+      "order": 2,
+      "text": "Tim marketing sering kehabisan waktu karena harus nulis script, syuting host, revisi visual, lalu sinkronin voice over satu per satu.",
+      "intent": "pain_point",
+      "emphasis_words": [
+        "kehabisan",
+        "marketing",
+        "sinkronin"
+      ],
+      "pause_after_ms": 300,
+      "estimated_duration_sec": 8.0
+    },
+    {
+      "beat_id": "beat_03",
+      "order": 3,
+      "text": "Sekarang semuanya bisa dirangkai dari satu prompt: sistem menyusun script, memecah jadi scene, bikin brief visual, dan menyiapkan prompt image serta video yang konsisten.",
+      "intent": "solution",
+      "emphasis_words": [
+        "menyiapkan",
+        "dirangkai",
+        "konsisten"
+      ],
+      "pause_after_ms": 300,
+      "estimated_duration_sec": 9.6
+    },
+    {
+      "beat_id": "beat_04",
+      "order": 4,
+      "text": "Asset karakter, style, dan brand rules dijaga tetap konsisten supaya setiap scene tetap terasa seperti satu creator yang sama.",
+      "intent": "proof",
+      "emphasis_words": [
+        "konsisten",
+        "karakter",
+        "creator"
+      ],
+      "pause_after_ms": 300,
+      "estimated_duration_sec": 7.6
+    },
+    {
+      "beat_id": "beat_05",
+      "order": 5,
+      "text": "Tinggal masukkan brief campaign, lalu engine ini siapkan materi produksi yang siap diteruskan ke generator image, video, dan voice over.",
+      "intent": "cta",
+      "emphasis_words": [
+        "diteruskan",
+        "generator",
+        "campaign"
+      ],
+      "pause_after_ms": 450,
+      "estimated_duration_sec": 8.0
+    }
+  ],
+  "total_estimated_duration_sec": 39.6
+}

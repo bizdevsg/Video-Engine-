@@ -1,0 +1,71 @@
+{
+  "script_text": "Hook kamu di sini. Pain point kamu di sini. Solusinya di sini. Proof di sini. CTA di sini.",
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "order": 1,
+      "text": "Hook kamu di sini.",
+      "intent": "hook",
+      "emphasis_words": [
+        "Hook",
+        "kamu",
+        "sini"
+      ],
+      "pause_after_ms": 300,
+      "estimated_duration_sec": 2.0
+    },
+    {
+      "beat_id": "beat_02",
+      "order": 2,
+      "text": "Pain point kamu di sini.",
+      "intent": "pain_point",
+      "emphasis_words": [
+        "point",
+        "kamu",
+        "Pain"
+      ],
+      "pause_after_ms": 300,
+      "estimated_duration_sec": 2.0
+    },
+    {
+      "beat_id": "beat_03",
+      "order": 3,
+      "text": "Solusinya di sini.",
+      "intent": "solution",
+      "emphasis_words": [
+        "Solusinya",
+        "sini",
+        "di"
+      ],
+      "pause_after_ms": 300,
+      "estimated_duration_sec": 2.0
+    },
+    {
+      "beat_id": "beat_04",
+      "order": 4,
+      "text": "Proof di sini.",
+      "intent": "proof",
+      "emphasis_words": [
+        "Proof",
+        "sini",
+        "di"
+      ],
+      "pause_after_ms": 300,
+      "estimated_duration_sec": 2.0
+    },
+    {
+      "beat_id": "beat_05",
+      "order": 5,
+      "text": "CTA di sini.",
+      "intent": "cta",
+      "emphasis_words": [
+        "sini",
+        "CTA",
+        "di"
+      ],
+      "pause_after_ms": 450,
+      "estimated_duration_sec": 2.0
+    }
+  ],
+  "total_estimated_duration_sec": 10.0
+}

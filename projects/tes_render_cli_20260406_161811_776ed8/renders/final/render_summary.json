@@ -1,0 +1,11 @@
+{
+  "project_id": "tes_render_cli_20260406_161811_776ed8",
+  "video_path": "C:\\laragon\\www\\Video-Engine-\\projects\\tes_render_cli_20260406_161811_776ed8\\renders\\final\\tes_render_cli_20260406_161811_776ed8.mp4",
+  "duration_sec": 52.27,
+  "fps": 12,
+  "resolution": {
+    "width": 360,
+    "height": 640
+  },
+  "voice": "id-ID-GadisNeural"
+}

@@ -1,0 +1,11 @@
+{
+  "project_id": "final_video_20260406_161925_81e4e9",
+  "video_path": "C:\\laragon\\www\\Video-Engine-\\projects\\final_video_20260406_161925_81e4e9\\renders\\final\\final_video_20260406_161925_81e4e9.mp4",
+  "duration_sec": 52.27,
+  "fps": 24,
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "voice": "id-ID-GadisNeural"
+}

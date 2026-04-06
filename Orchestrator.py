@@ -619,6 +619,11 @@ def build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument("--script", help="Optional prepared script. If omitted the engine generates one.")
     parser.add_argument("--project-name", help="Optional project name")
     parser.add_argument("--platform", default="tiktok", help="Target platform key from Scheme.json")
+    parser.add_argument("--render-video", action="store_true", help="Render a draft MP4 after generating the plan")
+    parser.add_argument("--voice", default="id-ID-GadisNeural", help="Edge TTS voice used when --render-video is enabled")
+    parser.add_argument("--fps", default=24, type=int, help="Output FPS used when --render-video is enabled")
+    parser.add_argument("--width", default=1080, type=int, help="Output width used when --render-video is enabled")
+    parser.add_argument("--height", default=1920, type=int, help="Output height used when --render-video is enabled")
     return parser
 
 
@@ -639,6 +644,18 @@ def main() -> None:
         "shot_count": len(package["shot_plan"]),
         "output_dir": str((OUTPUT_ROOT / project["project_id"]).resolve()),
     }
+    if args.render_video:
+        from render_video import render_project_video
+
+        render_result = render_project_video(
+            project_dir=OUTPUT_ROOT / project["project_id"],
+            voice=args.voice,
+            fps=args.fps,
+            size=(args.width, args.height),
+        )
+        summary["video_path"] = render_result["video_path"]
+        summary["duration_sec"] = render_result["duration_sec"]
+        summary["voice"] = render_result["voice"]
     print(json.dumps(summary, indent=2, ensure_ascii=False))
 
 

@@ -1,0 +1,11 @@
+{
+  "project_id": "ugc_auto_project_20260406_161220_4b6c94",
+  "video_path": "C:\\laragon\\www\\Video-Engine-\\projects\\ugc_auto_project_20260406_161220_4b6c94\\renders\\final\\ugc_auto_project_20260406_161220_4b6c94.mp4",
+  "duration_sec": 52.27,
+  "fps": 12,
+  "resolution": {
+    "width": 360,
+    "height": 640
+  },
+  "voice": "id-ID-GadisNeural"
+}
