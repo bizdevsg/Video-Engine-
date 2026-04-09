@@ -9,6 +9,8 @@ class GenerateProjectRequest(BaseModel):
     project_name: Optional[str] = None
     platform: str = "tiktok"
     render_video: bool = False
+    video_provider: str = "local"
+    video_model: str = "sora-2"
     voice: str = "id-ID-GadisNeural"
     fps: int = 24
     width: int = 1080
@@ -43,6 +45,11 @@ class ProjectDetailResponse(BaseModel):
     script_map: Optional[Dict[str, Any]] = None
     scene_plan: Optional[List[Dict[str, Any]]] = None
     shot_plan: Optional[List[Dict[str, Any]]] = None
+    timing_map: Optional[Dict[str, Any]] = None
+    prompts: Optional[Dict[str, Any]] = None
+    audio_plan: Optional[Dict[str, Any]] = None
+    subtitle_plan_resolved: Optional[List[Dict[str, Any]]] = None
+    ai_prompt_understanding: Optional[Dict[str, Any]] = None
     generation_plan: Optional[Dict[str, Any]] = None
     render_summary: Optional[Dict[str, Any]] = None
 
@@ -54,3 +61,17 @@ class GenerateProjectResponse(BaseModel):
     scene_count: int
     shot_count: int
     render: Optional[Dict[str, Any]] = None
+
+
+class ScenePromptUpdateRequest(BaseModel):
+    image_prompt: Optional[str] = None
+    video_prompt: Optional[str] = None
+    negative_prompt: Optional[str] = None
+    edit_notes: Optional[str] = None
+
+
+class SceneRenderRequest(BaseModel):
+    video_model: Optional[str] = None
+    width: Optional[int] = None
+    height: Optional[int] = None
+    video_prompt: Optional[str] = None

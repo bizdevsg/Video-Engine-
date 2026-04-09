@@ -1,0 +1,83 @@
+{
+  "script_text": "Hai, kamu yang baru mau mulai investasi! Aku juga dulu bingung, tapi sekarang aku pakai aplikasi ini yang gampang banget dipahami. Semua langkahnya jelas dan aman, cocok banget buat pemula kayak kita. Yuk, mulai investasi sekarang juga supaya masa depan lebih cerah! Klik link dan install aplikasinya, gampang dan terpercaya!",
+  "creative_intent": "Membangun kepercayaan dan edukasi bagi pemula untuk mulai investasi dengan aplikasi yang mudah dan terpercaya, serta mengajak mereka untuk segera menginstall aplikasi tersebut.",
+  "source_model": "gpt-4.1-mini",
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "order": 1,
+      "text": "Hai, kamu yang baru mau mulai investasi!",
+      "intent": "hook",
+      "emphasis_words": [
+        "investasi",
+        "mulai",
+        "baru"
+      ],
+      "pause_after_ms": 300,
+      "estimated_duration_sec": 5.0,
+      "start_sec": 0.0,
+      "end_sec": 5.0
+    },
+    {
+      "beat_id": "beat_02",
+      "order": 2,
+      "text": "Aku juga dulu bingung, tapi sekarang aku pakai aplikasi ini yang gampang banget dipahami.",
+      "intent": "pain_point",
+      "emphasis_words": [
+        "aplikasi",
+        "dipahami",
+        "sekarang"
+      ],
+      "pause_after_ms": 300,
+      "estimated_duration_sec": 7.0,
+      "start_sec": 5.0,
+      "end_sec": 12.0
+    },
+    {
+      "beat_id": "beat_03",
+      "order": 3,
+      "text": "Semua langkahnya jelas dan aman, cocok banget buat pemula kayak kita.",
+      "intent": "solution",
+      "emphasis_words": [
+        "langkahnya",
+        "banget",
+        "pemula"
+      ],
+      "pause_after_ms": 300,
+      "estimated_duration_sec": 6.0,
+      "start_sec": 12.0,
+      "end_sec": 18.0
+    },
+    {
+      "beat_id": "beat_04",
+      "order": 4,
+      "text": "Aku sudah coba dan hasilnya memuaskan, banyak teman juga pakai aplikasi ini.",
+      "intent": "proof",
+      "emphasis_words": [
+        "memuaskan",
+        "aplikasi",
+        "hasilnya"
+      ],
+      "pause_after_ms": 300,
+      "estimated_duration_sec": 6.0,
+      "start_sec": 18.0,
+      "end_sec": 24.0
+    },
+    {
+      "beat_id": "beat_05",
+      "order": 5,
+      "text": "Yuk, mulai investasi sekarang juga supaya masa depan lebih cerah! Klik link dan install aplikasinya, gampang dan terpercaya!",
+      "intent": "cta",
+      "emphasis_words": [
+        "aplikasinya",
+        "terpercaya",
+        "investasi"
+      ],
+      "pause_after_ms": 450,
+      "estimated_duration_sec": 6.0,
+      "start_sec": 24.0,
+      "end_sec": 30.0
+    }
+  ],
+  "total_estimated_duration_sec": 30.0
+}

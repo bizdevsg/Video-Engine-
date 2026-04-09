@@ -1,0 +1,11 @@
+{
+  "project_id": "test_20260409_110225_21610b",
+  "video_path": "F:\\VIDEO ENGINE\\projects\\test_20260409_110225_21610b\\renders\\final\\test_20260409_110225_21610b.mp4",
+  "duration_sec": 52.96,
+  "fps": 24,
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "voice": "id-ID-GadisNeural"
+}

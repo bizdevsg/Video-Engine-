@@ -1,0 +1,107 @@
+{
+  "scene_timing": [
+    {
+      "scene_id": "scene_01",
+      "start_sec": 0.0,
+      "end_sec": 5.0,
+      "duration_sec": 5.0
+    },
+    {
+      "scene_id": "scene_02",
+      "start_sec": 5.0,
+      "end_sec": 12.0,
+      "duration_sec": 7.0
+    },
+    {
+      "scene_id": "scene_03",
+      "start_sec": 12.0,
+      "end_sec": 18.0,
+      "duration_sec": 6.0
+    },
+    {
+      "scene_id": "scene_04",
+      "start_sec": 18.0,
+      "end_sec": 24.0,
+      "duration_sec": 6.0
+    },
+    {
+      "scene_id": "scene_05",
+      "start_sec": 24.0,
+      "end_sec": 30.0,
+      "duration_sec": 6.0
+    }
+  ],
+  "shot_timing": [
+    {
+      "shot_id": "scene_01_shot_01",
+      "scene_id": "scene_01",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "duration_sec": 3.5
+    },
+    {
+      "shot_id": "scene_01_shot_02",
+      "scene_id": "scene_01",
+      "start_sec": 3.5,
+      "end_sec": 5.0,
+      "duration_sec": 1.5
+    },
+    {
+      "shot_id": "scene_02_shot_01",
+      "scene_id": "scene_02",
+      "start_sec": 5.0,
+      "end_sec": 9.9,
+      "duration_sec": 4.9
+    },
+    {
+      "shot_id": "scene_02_shot_02",
+      "scene_id": "scene_02",
+      "start_sec": 9.9,
+      "end_sec": 12.0,
+      "duration_sec": 2.1
+    },
+    {
+      "shot_id": "scene_03_shot_01",
+      "scene_id": "scene_03",
+      "start_sec": 12.0,
+      "end_sec": 16.2,
+      "duration_sec": 4.2
+    },
+    {
+      "shot_id": "scene_03_shot_02",
+      "scene_id": "scene_03",
+      "start_sec": 16.2,
+      "end_sec": 18.0,
+      "duration_sec": 1.8
+    },
+    {
+      "shot_id": "scene_04_shot_01",
+      "scene_id": "scene_04",
+      "start_sec": 18.0,
+      "end_sec": 22.2,
+      "duration_sec": 4.2
+    },
+    {
+      "shot_id": "scene_04_shot_02",
+      "scene_id": "scene_04",
+      "start_sec": 22.2,
+      "end_sec": 24.0,
+      "duration_sec": 1.8
+    },
+    {
+      "shot_id": "scene_05_shot_01",
+      "scene_id": "scene_05",
+      "start_sec": 24.0,
+      "end_sec": 28.2,
+      "duration_sec": 4.2
+    },
+    {
+      "shot_id": "scene_05_shot_02",
+      "scene_id": "scene_05",
+      "start_sec": 28.2,
+      "end_sec": 30.0,
+      "duration_sec": 1.8
+    }
+  ],
+  "total_duration_sec": 30.0
+}

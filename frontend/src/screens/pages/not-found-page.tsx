@@ -7,7 +7,7 @@ export function NotFoundPage() {
       <h2 className="font-heading text-4xl">404</h2>
       <p className="text-muted-foreground">Halaman tidak ditemukan.</p>
       <Button asChild>
-        <Link href="/">Kembali ke Dashboard</Link>
+        <Link href="/">Kembali ke Workflow</Link>
       </Button>
     </section>
   );

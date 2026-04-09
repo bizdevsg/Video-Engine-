@@ -1,0 +1,75 @@
+{
+  "provider": "openai_sora",
+  "model": "sora-2",
+  "project_id": "test_jam_5_sore_sebelum_pulang_kantor_20260409_165927_000b5c",
+  "video_path": "F:\\VIDEO ENGINE\\projects\\test_jam_5_sore_sebelum_pulang_kantor_20260409_165927_000b5c\\renders\\final\\test_jam_5_sore_sebelum_pulang_kantor_20260409_165927_000b5c.mp4",
+  "duration_sec": 24.2,
+  "scene_count": 5,
+  "voice": "id-ID-GadisNeural",
+  "audio_path": "F:\\VIDEO ENGINE\\projects\\test_jam_5_sore_sebelum_pulang_kantor_20260409_165927_000b5c\\renders\\audio\\voiceover.wav",
+  "audio_duration_sec": 37.42,
+  "subtitle_path": "F:\\VIDEO ENGINE\\projects\\test_jam_5_sore_sebelum_pulang_kantor_20260409_165927_000b5c\\renders\\audio\\subtitle.srt",
+  "clips": [
+    {
+      "scene_id": "scene_01",
+      "prompt": "Create a tiktok UGC video scene for char_host_stacy_front. Lock identity to the same exact creator across all scenes. Keep face shape, hair, age range, skin tone, and wardrobe family consistent. No identity drift, no different person, no costume swap. Use the provided reference image as the canonical host identity. Brand-safe composition only. Style: style_ugc_clean_high_trust. Required assets: char_host_stacy_front. Narration intent: Hai, aku Stacy! Aku mau cerita nih soal aplikasi SOLID yang aku pakai buat atur keuangan sehari-hari.. Make the first frame clear, natural, high-trust, and edit-friendly.",
+      "requested_seconds": 5.0,
+      "model_seconds": 4,
+      "size": "720x1280",
+      "output_path": "F:\\VIDEO ENGINE\\projects\\test_jam_5_sore_sebelum_pulang_kantor_20260409_165927_000b5c\\renders\\clips_sora\\scene_01.mp4",
+      "video_id": "video_69d77882aab88191bd7e4538b422ff8b0849674fab198e45",
+      "status": "completed",
+      "clip_download_url": "/api/projects/test_jam_5_sore_sebelum_pulang_kantor_20260409_165927_000b5c/clips/scene_01"
+    },
+    {
+      "scene_id": "scene_02",
+      "prompt": "Create a tiktok UGC video scene for char_host_stacy_front. Lock identity to the same exact creator across all scenes. Keep face shape, hair, age range, skin tone, and wardrobe family consistent. No identity drift, no different person, no costume swap. Use the provided reference image as the canonical host identity. Brand-safe composition only. Style: style_ugc_clean_high_trust. Required assets: char_host_stacy_front. Narration intent: Awalnya aku ragu, tapi ternyata gampang banget dipakai dan bikin aku lebih disiplin nabung.. Make the first frame clear, natural, high-trust, and edit-friendly.",
+      "requested_seconds": 6.0,
+      "model_seconds": 4,
+      "size": "720x1280",
+      "output_path": "F:\\VIDEO ENGINE\\projects\\test_jam_5_sore_sebelum_pulang_kantor_20260409_165927_000b5c\\renders\\clips_sora\\scene_02.mp4",
+      "video_id": "video_69d778e565288193a703f73772d74add0644fbf356fe3f82",
+      "status": "completed",
+      "clip_download_url": "/api/projects/test_jam_5_sore_sebelum_pulang_kantor_20260409_165927_000b5c/clips/scene_02"
+    },
+    {
+      "scene_id": "scene_03",
+      "prompt": "Create a tiktok UGC video scene for char_host_stacy_front. Lock identity to the same exact creator across all scenes. Keep face shape, hair, age range, skin tone, and wardrobe family consistent. No identity drift, no different person, no costume swap. Use the provided reference image as the canonical host identity. Brand-safe composition only. Style: style_ugc_clean_high_trust. Required assets: char_host_stacy_front, device_phone_generic_black_01. Narration intent: Lihat deh, ini tampilan aplikasinya yang simpel dan jelas banget.. Make the first frame clear, natural, high-trust, and edit-friendly.",
+      "requested_seconds": 6.0,
+      "model_seconds": 4,
+      "size": "720x1280",
+      "output_path": "F:\\VIDEO ENGINE\\projects\\test_jam_5_sore_sebelum_pulang_kantor_20260409_165927_000b5c\\renders\\clips_sora\\scene_03.mp4",
+      "video_id": "video_69d779571f108191bdf5d56c13ae74e0058063d4e10eef57",
+      "status": "completed",
+      "clip_download_url": "/api/projects/test_jam_5_sore_sebelum_pulang_kantor_20260409_165927_000b5c/clips/scene_03"
+    },
+    {
+      "scene_id": "scene_04",
+      "prompt": "Create a tiktok UGC video scene for char_host_stacy_front. Lock identity to the same exact creator across all scenes. Keep face shape, hair, age range, skin tone, and wardrobe family consistent. No identity drift, no different person, no costume swap. Use the provided reference image as the canonical host identity. Brand-safe composition only. Style: style_ugc_clean_high_trust. Required assets: char_host_stacy_front, device_phone_generic_black_01. Narration intent: Aku suka banget fitur pengingat tagihan yang bikin aku nggak pernah telat bayar.. Make the first frame clear, natural, high-trust, and edit-friendly.",
+      "requested_seconds": 6.0,
+      "model_seconds": 4,
+      "size": "720x1280",
+      "output_path": "F:\\VIDEO ENGINE\\projects\\test_jam_5_sore_sebelum_pulang_kantor_20260409_165927_000b5c\\renders\\clips_sora\\scene_04.mp4",
+      "video_id": "video_69d779f4c8148198bca35e1c5989b2010f813e955e5cedb9",
+      "status": "completed",
+      "clip_download_url": "/api/projects/test_jam_5_sore_sebelum_pulang_kantor_20260409_165927_000b5c/clips/scene_04"
+    },
+    {
+      "scene_id": "scene_05",
+      "prompt": "Create a tiktok UGC video scene for char_host_stacy_front. Lock identity to the same exact creator across all scenes. Keep face shape, hair, age range, skin tone, and wardrobe family consistent. No identity drift, no different person, no costume swap. Use the provided reference image as the canonical host identity. Brand-safe composition only. Style: style_ugc_clean_high_trust. Required assets: char_host_stacy_front, device_phone_generic_black_01, brand_logo_placeholder. Narration intent: Kalau kamu juga pengen keuangan lebih rapi tanpa ribet, coba deh SOLID. Link ada di bio ya!. Make the first frame clear, natural, high-trust, and edit-friendly.",
+      "requested_seconds": 7.0,
+      "model_seconds": 8,
+      "size": "720x1280",
+      "output_path": "F:\\VIDEO ENGINE\\projects\\test_jam_5_sore_sebelum_pulang_kantor_20260409_165927_000b5c\\renders\\clips_sora\\scene_05.mp4",
+      "video_id": "video_69d77a66d0448193bba523a25a595ced00998001d0899218",
+      "status": "completed",
+      "clip_download_url": "/api/projects/test_jam_5_sore_sebelum_pulang_kantor_20260409_165927_000b5c/clips/scene_05"
+    }
+  ],
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "video_download_url": "/api/projects/test_jam_5_sore_sebelum_pulang_kantor_20260409_165927_000b5c/video",
+  "audio_download_url": "/api/projects/test_jam_5_sore_sebelum_pulang_kantor_20260409_165927_000b5c/audio"
+}

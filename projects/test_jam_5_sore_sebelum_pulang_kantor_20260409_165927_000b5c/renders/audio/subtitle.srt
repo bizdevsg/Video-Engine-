@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:04,300
+Hai, aku Stacy! Aku mau cerita nih soal aplikasi SOLID yang aku pakai buat atur keuangan sehari-hari.
+
+2
+00:00:04,300 --> 00:00:08,600
+Awalnya aku ragu, tapi ternyata gampang banget dipakai dan bikin aku lebih disiplin nabung.
+
+3
+00:00:08,600 --> 00:00:12,900
+Lihat deh, ini tampilan aplikasinya yang simpel dan jelas banget.
+
+4
+00:00:12,900 --> 00:00:17,200
+Aku suka banget fitur pengingat tagihan yang bikin aku nggak pernah telat bayar.
+
+5
+00:00:17,200 --> 00:00:24,200
+Kalau kamu juga pengen keuangan lebih rapi tanpa ribet, coba deh SOLID. Link ada di bio ya!

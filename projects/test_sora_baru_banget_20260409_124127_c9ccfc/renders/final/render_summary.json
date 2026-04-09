@@ -1,0 +1,63 @@
+{
+  "provider": "openai_sora",
+  "model": "sora-2",
+  "video_path": "F:\\VIDEO ENGINE\\projects\\test_sora_baru_banget_20260409_124127_c9ccfc\\renders\\final\\test_sora_baru_banget_20260409_124127_c9ccfc.mp4",
+  "duration_sec": 23.5,
+  "scene_count": 5,
+  "clips": [
+    {
+      "scene_id": "scene_01",
+      "prompt": "Create a tiktok UGC video scene for char_host_stacy_front. Keep the same creator identity and brand-safe composition. Style: style_ugc_clean_high_trust. Required assets: char_host_stacy_front. Narration intent: Kalau bikin video iklan ugc untuk aplikasi solid, kenapa masih produksi konten dengan workflow manual yang makan waktu?. Make the first frame clear, natural, high-trust, and edit-friendly.",
+      "requested_seconds": 5.3,
+      "model_seconds": 4,
+      "size": "720x1280",
+      "output_path": "F:\\VIDEO ENGINE\\projects\\test_sora_baru_banget_20260409_124127_c9ccfc\\renders\\clips_sora\\scene_01.mp4",
+      "video_id": "video_69d73c0be52881918739d9ef062686660a6650efa224cf92",
+      "status": "completed"
+    },
+    {
+      "scene_id": "scene_02",
+      "prompt": "Create a tiktok UGC video scene for char_host_stacy_front. Keep the same creator identity and brand-safe composition. Style: style_ugc_clean_high_trust. Required assets: char_host_stacy_front. Narration intent: Tim marketing sering kehabisan waktu karena harus nulis script, syuting host, revisi visual, lalu sinkronin voice over satu per satu.. Make the first frame clear, natural, high-trust, and edit-friendly.",
+      "requested_seconds": 5.9,
+      "model_seconds": 4,
+      "size": "720x1280",
+      "output_path": "F:\\VIDEO ENGINE\\projects\\test_sora_baru_banget_20260409_124127_c9ccfc\\renders\\clips_sora\\scene_02.mp4",
+      "video_id": "video_69d73c56f26c81918272cbe9fbb520eb0c4fd04726210cfa",
+      "status": "completed"
+    },
+    {
+      "scene_id": "scene_03",
+      "prompt": "Create a tiktok UGC video scene for char_host_stacy_front. Keep the same creator identity and brand-safe composition. Style: style_ugc_clean_high_trust. Required assets: char_host_stacy_front, device_phone_generic_black_01. Narration intent: Sekarang semuanya bisa dirangkai dari satu prompt: sistem menyusun script, memecah jadi scene, bikin brief visual, dan menyiapkan prompt image serta video yang konsisten.. Make the first frame clear, natural, high-trust, and edit-friendly.",
+      "requested_seconds": 7.1,
+      "model_seconds": 8,
+      "size": "720x1280",
+      "output_path": "F:\\VIDEO ENGINE\\projects\\test_sora_baru_banget_20260409_124127_c9ccfc\\renders\\clips_sora\\scene_03.mp4",
+      "video_id": "video_69d73ca545e481909cd1ce90b1ce22b40363200e0a306882",
+      "status": "completed"
+    },
+    {
+      "scene_id": "scene_04",
+      "prompt": "Create a tiktok UGC video scene for char_host_stacy_front. Keep the same creator identity and brand-safe composition. Style: style_ugc_clean_high_trust. Required assets: char_host_stacy_front, device_phone_generic_black_01. Narration intent: Asset karakter, style, dan brand rules dijaga tetap konsisten supaya setiap scene tetap terasa seperti satu creator yang sama.. Make the first frame clear, natural, high-trust, and edit-friendly.",
+      "requested_seconds": 5.6,
+      "model_seconds": 4,
+      "size": "720x1280",
+      "output_path": "F:\\VIDEO ENGINE\\projects\\test_sora_baru_banget_20260409_124127_c9ccfc\\renders\\clips_sora\\scene_04.mp4",
+      "video_id": "video_69d73d2471d481909e66bcf2a5a7739a0357f4ca4ee8f8b2",
+      "status": "completed"
+    },
+    {
+      "scene_id": "scene_05",
+      "prompt": "Create a tiktok UGC video scene for char_host_stacy_front. Keep the same creator identity and brand-safe composition. Style: style_ugc_clean_high_trust. Required assets: char_host_stacy_front, device_phone_generic_black_01, brand_logo_placeholder. Narration intent: Tinggal masukkan brief campaign, lalu engine ini siapkan materi produksi yang siap diteruskan ke generator image, video, dan voice over.. Make the first frame clear, natural, high-trust, and edit-friendly.",
+      "requested_seconds": 6.1,
+      "model_seconds": 4,
+      "size": "720x1280",
+      "output_path": "F:\\VIDEO ENGINE\\projects\\test_sora_baru_banget_20260409_124127_c9ccfc\\renders\\clips_sora\\scene_05.mp4",
+      "video_id": "video_69d73d72a8d881909f317db5af3390560106cc52f6321262",
+      "status": "completed"
+    }
+  ],
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  }
+}

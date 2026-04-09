@@ -1,0 +1,42 @@
+{
+  "creative_intent": "Membagikan pengalaman jujur menggunakan aplikasi SOLID dengan gaya natural dan relatable untuk menarik pengguna baru di TikTok.",
+  "script_text": "Hai, aku Stacy! Aku mau cerita nih soal aplikasi SOLID yang aku pakai buat atur keuangan sehari-hari. Awalnya aku ragu, tapi ternyata gampang banget dipakai dan bikin aku lebih disiplin nabung. Lihat deh, ini tampilan aplikasinya yang simpel dan jelas banget. Aku suka banget fitur pengingat tagihan yang bikin aku nggak pernah telat bayar. Kalau kamu juga pengen keuangan lebih rapi tanpa ribet, coba deh SOLID. Link ada di bio ya!",
+  "beats": [
+    {
+      "intent": "hook",
+      "text": "Hai, aku Stacy! Aku mau cerita nih soal aplikasi SOLID yang aku pakai buat atur keuangan sehari-hari.",
+      "duration_sec": 5.0,
+      "scene_brief": "Stacy berbicara langsung ke kamera dengan ekspresi santai dan ramah, latar belakang ruangan rumah yang sederhana.",
+      "visual_intent": "Close-up wajah Stacy, natural lighting, fokus pada ekspresi yang relatable dan jujur."
+    },
+    {
+      "intent": "pain_point",
+      "text": "Awalnya aku ragu, tapi ternyata gampang banget dipakai dan bikin aku lebih disiplin nabung.",
+      "duration_sec": 6.0,
+      "scene_brief": "Stacy melanjutkan cerita sambil menunjukkan ekspresi sedikit ragu lalu berubah yakin.",
+      "visual_intent": "Medium shot Stacy, ekspresi berubah dari ragu ke percaya diri, natural gesture tangan."
+    },
+    {
+      "intent": "solution",
+      "text": "Lihat deh, ini tampilan aplikasinya yang simpel dan jelas banget.",
+      "duration_sec": 6.0,
+      "scene_brief": "Tampilan layar ponsel dengan screenshot UI aplikasi SOLID, Stacy menunjuk layar sambil menjelaskan.",
+      "visual_intent": "Close-up layar ponsel dengan UI SOLID yang sudah disediakan, overlay teks singkat yang menonjolkan fitur utama."
+    },
+    {
+      "intent": "proof",
+      "text": "Aku suka banget fitur pengingat tagihan yang bikin aku nggak pernah telat bayar.",
+      "duration_sec": 6.0,
+      "scene_brief": "Stacy kembali ke kamera sambil tersenyum dan menunjukkan gesture jempol ke atas.",
+      "visual_intent": "Close-up wajah Stacy dengan ekspresi puas dan gesture positif, background tetap konsisten."
+    },
+    {
+      "intent": "cta",
+      "text": "Kalau kamu juga pengen keuangan lebih rapi tanpa ribet, coba deh SOLID. Link ada di bio ya!",
+      "duration_sec": 7.0,
+      "scene_brief": "Stacy mengakhiri video dengan ajakan yang ramah dan santai, menunjuk ke arah bawah layar sebagai simbol link di bio.",
+      "visual_intent": "Medium shot Stacy dengan senyum hangat, teks CTA muncul di layar bawah, natural lighting."
+    }
+  ],
+  "source_model": "gpt-4.1-mini"
+}

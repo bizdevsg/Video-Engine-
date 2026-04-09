@@ -1,17 +1,23 @@
 import argparse
 import json
+import os
 import re
 from dataclasses import asdict, dataclass
 from datetime import datetime
 from pathlib import Path
-from typing import Dict, List, Optional
+from typing import Any, Dict, List, Optional
 from uuid import uuid4
 
+from dotenv import load_dotenv
+from openai import OpenAI
 
 ROOT = Path(__file__).resolve().parent
 SCHEME_PATH = ROOT / "Scheme.json"
 ASSET_DIR = ROOT / "Asset"
 OUTPUT_ROOT = ROOT / "projects"
+load_dotenv(ROOT / "backend" / ".env")
+load_dotenv(ROOT / "backend" / "api" / ".env")
+load_dotenv(ROOT / ".env")
 
 
 INTENT_ORDER = ["hook", "pain_point", "solution", "proof", "cta"]
@@ -54,7 +60,12 @@ class VideoGenerationEngine:
     ) -> Dict:
         platform_name = platform or self.settings.get("default_platform", "tiktok")
         platform_rules = self.platform_defaults.get(platform_name, {})
-        active_script = script.strip() if script else self._generate_script_from_brief(brief)
+        ai_plan = None
+        if script:
+            active_script = script.strip()
+        else:
+            ai_plan = self._generate_script_plan_with_ai(brief=brief, platform_name=platform_name, platform_rules=platform_rules)
+            active_script = ai_plan["script_text"] if ai_plan else self._generate_script_from_brief(brief)
         project_id = self._make_project_id(project_name)
 
         project_manifest = self._build_project_manifest(
@@ -66,12 +77,13 @@ class VideoGenerationEngine:
             platform_rules=platform_rules,
             generated_script=script is None,
         )
-        script_map = self._parse_script(active_script)
-        scene_plan = self._build_scene_plan(script_map, platform_rules)
+        script_map = self._parse_script(active_script, ai_plan=ai_plan)
+        scene_plan = self._build_scene_plan(script_map, platform_rules, ai_plan=ai_plan)
         shot_plan = self._build_shot_plan(scene_plan, platform_rules)
         prompts = self._compile_prompts(scene_plan, shot_plan, platform_rules)
         audio_plan = self._build_audio_plan(project_manifest, script_map, scene_plan)
         generation_plan = self._build_generation_plan(shot_plan)
+        timing_map = self._build_timing_map(scene_plan=scene_plan, shot_plan=shot_plan)
 
         package = {
             "project_manifest": project_manifest,
@@ -81,9 +93,133 @@ class VideoGenerationEngine:
             "prompts": prompts,
             "audio_plan": audio_plan,
             "generation_plan": generation_plan,
+            "timing_map": timing_map,
+            "ai_plan": ai_plan,
         }
         self._write_outputs(project_id, package)
         return package
+
+    def _generate_script_plan_with_ai(self, brief: str, platform_name: str, platform_rules: Dict) -> Optional[Dict[str, Any]]:
+        api_key = str(os.getenv("OPENAI_API_KEY", "")).strip()
+        if not api_key:
+            return None
+
+        preferred_model = str(os.getenv("PROMPT_ENGINE_MODEL", "gpt-4.1-mini")).strip()
+        model_candidates = [preferred_model, "gpt-4.1-mini", "gpt-4o-mini", "gpt-4.1"]
+        model_candidates = [item for item in dict.fromkeys(model_candidates) if item]
+        target_duration = int(platform_rules.get("target_duration_sec", 30))
+        style_id = self.settings.get("default_style_id", "ugc_clean_high_trust")
+        character_id = self.settings.get("default_character_id", "main_host")
+
+        system_prompt = (
+            "You are a senior short-video creative strategist. "
+            "Turn user brief into a production-ready Indonesian script plan that is faithful to the brief."
+        )
+        user_prompt = (
+            "Return ONLY valid JSON with this shape:\n"
+            "{\n"
+            '  "creative_intent": "string",\n'
+            '  "script_text": "string",\n'
+            '  "beats": [\n'
+            "    {\n"
+            '      "intent": "hook|pain_point|solution|proof|cta",\n'
+            '      "text": "string",\n'
+            '      "duration_sec": number,\n'
+            '      "scene_brief": "string",\n'
+            '      "visual_intent": "string"\n'
+            "    }\n"
+            "  ]\n"
+            "}\n\n"
+            f"Constraints:\n"
+            f"- Language: Indonesian\n"
+            f"- Platform: {platform_name}\n"
+            f"- Total duration target: ~{target_duration} seconds\n"
+            f"- Style lock: {style_id}\n"
+            f"- Character lock: {character_id}\n"
+            f"- Scene count between 4 and 7 beats\n"
+            f"- Keep claims realistic and avoid hallucinated product features.\n"
+            f"- Script must closely match user intent.\n\n"
+            f"User brief:\n{brief}\n"
+        )
+        client = OpenAI(api_key=api_key)
+        for model in model_candidates:
+            try:
+                response = client.responses.create(
+                    model=model,
+                    temperature=0.2,
+                    input=[
+                        {"role": "system", "content": system_prompt},
+                        {"role": "user", "content": user_prompt},
+                    ],
+                )
+                raw = (response.output_text or "").strip()
+                if not raw:
+                    continue
+                payload = self._extract_json_object(raw)
+                if not payload:
+                    continue
+
+                beats = payload.get("beats") or []
+                if not isinstance(beats, list) or len(beats) < 3:
+                    continue
+
+                valid_beats: List[Dict[str, Any]] = []
+                for item in beats:
+                    if not isinstance(item, dict):
+                        continue
+                    text = self._normalize_spaces(str(item.get("text", "")))
+                    if not text:
+                        continue
+                    duration = float(item.get("duration_sec") or 0)
+                    duration = duration if duration > 0 else self._estimate_duration(text)
+                    valid_beats.append(
+                        {
+                            "intent": str(item.get("intent") or "solution"),
+                            "text": text,
+                            "duration_sec": round(max(1.8, duration), 1),
+                            "scene_brief": self._normalize_spaces(str(item.get("scene_brief", ""))),
+                            "visual_intent": self._normalize_spaces(str(item.get("visual_intent", ""))),
+                        }
+                    )
+                if len(valid_beats) < 3:
+                    continue
+
+                script_text = payload.get("script_text")
+                if not isinstance(script_text, str) or not script_text.strip():
+                    script_text = "\n".join(item["text"] for item in valid_beats)
+
+                return {
+                    "creative_intent": self._normalize_spaces(str(payload.get("creative_intent", ""))),
+                    "script_text": script_text.strip(),
+                    "beats": valid_beats,
+                    "source_model": model,
+                }
+            except Exception:
+                continue
+        return None
+
+    def _extract_json_object(self, raw: str) -> Optional[Dict[str, Any]]:
+        raw = raw.strip()
+        if raw.startswith("```"):
+            raw = raw.strip("`")
+            if "\n" in raw:
+                raw = raw.split("\n", 1)[1]
+        try:
+            parsed = json.loads(raw)
+            return parsed if isinstance(parsed, dict) else None
+        except json.JSONDecodeError:
+            pass
+
+        start = raw.find("{")
+        end = raw.rfind("}")
+        if start >= 0 and end > start:
+            chunk = raw[start : end + 1]
+            try:
+                parsed = json.loads(chunk)
+                return parsed if isinstance(parsed, dict) else None
+            except json.JSONDecodeError:
+                return None
+        return None
 
     def _load_json(self, path: Path) -> Dict:
         with path.open("r", encoding="utf-8") as handle:
@@ -167,7 +303,48 @@ class VideoGenerationEngine:
             },
         }
 
-    def _parse_script(self, script: str) -> Dict:
+    def _parse_script(self, script: str, ai_plan: Optional[Dict[str, Any]] = None) -> Dict:
+        if ai_plan and isinstance(ai_plan.get("beats"), list):
+            beats: List[Beat] = []
+            cursor = 0.0
+            source_beats = ai_plan.get("beats", [])
+            for index, item in enumerate(source_beats, start=1):
+                text = self._normalize_spaces(str(item.get("text", "")))
+                if not text:
+                    continue
+                intent = str(item.get("intent") or self._infer_intent(text, index, len(source_beats)))
+                duration = round(max(1.8, float(item.get("duration_sec") or self._estimate_duration(text))), 1)
+                beat = Beat(
+                    beat_id=f"beat_{index:02d}",
+                    order=index,
+                    text=text,
+                    intent=intent,
+                    emphasis_words=self._extract_emphasis_words(text),
+                    pause_after_ms=300 if intent != "cta" else 450,
+                    estimated_duration_sec=duration,
+                )
+                beats.append(beat)
+                cursor += duration
+
+            if beats:
+                timeline_cursor = 0.0
+                beat_rows = []
+                for beat in beats:
+                    start = round(timeline_cursor, 2)
+                    end = round(timeline_cursor + beat.estimated_duration_sec, 2)
+                    row = asdict(beat)
+                    row["start_sec"] = start
+                    row["end_sec"] = end
+                    beat_rows.append(row)
+                    timeline_cursor = end
+                return {
+                    "script_text": script,
+                    "creative_intent": ai_plan.get("creative_intent"),
+                    "source_model": ai_plan.get("source_model"),
+                    "beats": beat_rows,
+                    "total_estimated_duration_sec": round(timeline_cursor, 2),
+                }
+
         segments = self._split_script(script)
         beats: List[Beat] = []
 
@@ -185,10 +362,19 @@ class VideoGenerationEngine:
                 )
             )
 
+        beat_rows = [asdict(beat) for beat in beats]
+        timeline_cursor = 0.0
+        for row in beat_rows:
+            start = round(timeline_cursor, 2)
+            end = round(timeline_cursor + row["estimated_duration_sec"], 2)
+            row["start_sec"] = start
+            row["end_sec"] = end
+            timeline_cursor = end
+
         return {
             "script_text": script,
-            "beats": [asdict(beat) for beat in beats],
-            "total_estimated_duration_sec": round(sum(item.estimated_duration_sec for item in beats), 2),
+            "beats": beat_rows,
+            "total_estimated_duration_sec": round(timeline_cursor, 2),
         }
 
     def _split_script(self, script: str) -> List[str]:
@@ -219,24 +405,30 @@ class VideoGenerationEngine:
     def _estimate_duration(self, text: str) -> float:
         return round(max(2.0, len(text.split()) / 2.5), 1)
 
-    def _build_scene_plan(self, script_map: Dict, platform_rules: Dict) -> List[Dict]:
+    def _build_scene_plan(self, script_map: Dict, platform_rules: Dict, ai_plan: Optional[Dict[str, Any]] = None) -> List[Dict]:
         scenes: List[Dict] = []
         fitted_durations = self._fit_durations(
             [beat["estimated_duration_sec"] for beat in script_map["beats"]],
             platform_rules.get("target_duration_sec", 30),
         )
+        ai_beats = ai_plan.get("beats", []) if ai_plan else []
         for index, beat in enumerate(script_map["beats"], start=1):
+            ai_beat = ai_beats[index - 1] if index - 1 < len(ai_beats) and isinstance(ai_beats[index - 1], dict) else {}
+            scene_brief = self._normalize_spaces(str(ai_beat.get("scene_brief", ""))) or self._scene_brief_for_intent(beat["intent"], beat["text"])
             scenes.append(
                 {
                     "scene_id": f"scene_{index:02d}",
                     "order": index,
                     "purpose": beat["intent"],
                     "narration_text": beat["text"],
-                    "scene_brief": self._scene_brief_for_intent(beat["intent"], beat["text"]),
+                    "scene_brief": scene_brief,
+                    "scene_visual_intent": self._normalize_spaces(str(ai_beat.get("visual_intent", ""))),
                     "duration_target_sec": fitted_durations[index - 1],
                     "primary_shot_type": self._primary_shot_type_for_intent(beat["intent"]),
                     "asset_priority": self._resolve_scene_assets(beat["intent"]),
                     "platform_framing": platform_rules.get("framing", "vertical 9:16"),
+                    "start_sec": beat.get("start_sec"),
+                    "end_sec": beat.get("end_sec"),
                 }
             )
         return scenes
@@ -344,8 +536,8 @@ class VideoGenerationEngine:
         for index, beat in enumerate(script_map["beats"], start=1):
             scene_id = f"scene_{index:02d}"
             beat_duration = scene_duration_map.get(scene_id, beat["estimated_duration_sec"])
-            start = round(cursor, 2)
-            end = round(cursor + beat_duration, 2)
+            start = beat.get("start_sec", round(cursor, 2))
+            end = beat.get("end_sec", round(start + beat_duration, 2))
             subtitle_plan.append(
                 {
                     "beat_id": beat["beat_id"],
@@ -372,6 +564,47 @@ class VideoGenerationEngine:
             ],
             "subtitle_plan": subtitle_plan,
             "estimated_total_duration_sec": round(cursor, 2),
+        }
+
+    def _build_timing_map(self, scene_plan: List[Dict], shot_plan: List[Dict]) -> Dict:
+        scenes_timeline = []
+        cursor = 0.0
+        for scene in scene_plan:
+            start = float(scene.get("start_sec") if scene.get("start_sec") is not None else cursor)
+            duration = float(scene.get("duration_target_sec") or 0.0)
+            end = float(scene.get("end_sec") if scene.get("end_sec") is not None else start + duration)
+            scenes_timeline.append(
+                {
+                    "scene_id": scene["scene_id"],
+                    "start_sec": round(start, 2),
+                    "end_sec": round(end, 2),
+                    "duration_sec": round(max(0.0, end - start), 2),
+                }
+            )
+            cursor = end
+
+        shot_rows = []
+        for scene in scene_plan:
+            scene_id = scene["scene_id"]
+            scene_start = next((item["start_sec"] for item in scenes_timeline if item["scene_id"] == scene_id), 0.0)
+            scene_shots = [shot for shot in shot_plan if shot.get("scene_id") == scene_id]
+            shot_cursor = scene_start
+            for shot in scene_shots:
+                duration = float(shot.get("duration_sec") or 0.0)
+                shot_rows.append(
+                    {
+                        "shot_id": shot["shot_id"],
+                        "scene_id": scene_id,
+                        "start_sec": round(shot_cursor, 2),
+                        "end_sec": round(shot_cursor + duration, 2),
+                        "duration_sec": round(duration, 2),
+                    }
+                )
+                shot_cursor += duration
+        return {
+            "scene_timing": scenes_timeline,
+            "shot_timing": shot_rows,
+            "total_duration_sec": round(scenes_timeline[-1]["end_sec"], 2) if scenes_timeline else 0.0,
         }
 
     def _build_generation_plan(self, shot_plan: List[Dict]) -> Dict:
@@ -414,11 +647,14 @@ class VideoGenerationEngine:
         self._write_json(planning_dir / "script_map.json", package["script_map"])
         self._write_json(planning_dir / "scene_plan.json", package["scene_plan"])
         self._write_json(planning_dir / "shot_plan.json", package["shot_plan"])
+        self._write_json(planning_dir / "timing_map.json", package["timing_map"])
         self._write_json(prompt_dir / "image_prompts.json", package["prompts"]["image_prompts"])
         self._write_json(prompt_dir / "video_prompts.json", package["prompts"]["video_prompts"])
         self._write_json(prompt_dir / "edit_instructions.json", package["prompts"]["edit_instructions"])
         self._write_json(audio_dir / "audio_plan.json", package["audio_plan"])
         self._write_json(base_dir / "generation_plan.json", package["generation_plan"])
+        if package.get("ai_plan"):
+            self._write_json(base_dir / "ai_prompt_understanding.json", package["ai_plan"])
 
     def _write_json(self, path: Path, payload) -> None:
         with path.open("w", encoding="utf-8") as handle:

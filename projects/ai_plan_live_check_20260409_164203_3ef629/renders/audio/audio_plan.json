@@ -1,0 +1,104 @@
+{
+  "voice_id": "voice_female_warm_id_01",
+  "voice_profile": {
+    "label": "Warm Female Indonesian VO",
+    "language": "id-ID",
+    "tone": "warm, confident, creator-style",
+    "delivery": "clear spoken Indonesian with social ad pacing"
+  },
+  "speech_timing": [
+    {
+      "beat_id": "beat_01",
+      "emotion": "energetic",
+      "pace": "fast",
+      "pause_after_ms": 300,
+      "emphasis_words": [
+        "investasi",
+        "mulai",
+        "baru"
+      ]
+    },
+    {
+      "beat_id": "beat_02",
+      "emotion": "empathetic",
+      "pace": "medium",
+      "pause_after_ms": 300,
+      "emphasis_words": [
+        "aplikasi",
+        "dipahami",
+        "sekarang"
+      ]
+    },
+    {
+      "beat_id": "beat_03",
+      "emotion": "confident",
+      "pace": "medium_fast",
+      "pause_after_ms": 300,
+      "emphasis_words": [
+        "langkahnya",
+        "banget",
+        "pemula"
+      ]
+    },
+    {
+      "beat_id": "beat_04",
+      "emotion": "assured",
+      "pace": "medium",
+      "pause_after_ms": 300,
+      "emphasis_words": [
+        "memuaskan",
+        "aplikasi",
+        "hasilnya"
+      ]
+    },
+    {
+      "beat_id": "beat_05",
+      "emotion": "encouraging",
+      "pace": "medium_slow",
+      "pause_after_ms": 450,
+      "emphasis_words": [
+        "aplikasinya",
+        "terpercaya",
+        "investasi"
+      ]
+    }
+  ],
+  "subtitle_plan": [
+    {
+      "beat_id": "beat_01",
+      "scene_id": "scene_01",
+      "start_sec": 0.0,
+      "end_sec": 5.0,
+      "text": "Hai, kamu yang baru mau mulai investasi!"
+    },
+    {
+      "beat_id": "beat_02",
+      "scene_id": "scene_02",
+      "start_sec": 5.0,
+      "end_sec": 12.0,
+      "text": "Aku juga dulu bingung, tapi sekarang aku pakai aplikasi ini yang gampang banget dipahami."
+    },
+    {
+      "beat_id": "beat_03",
+      "scene_id": "scene_03",
+      "start_sec": 12.0,
+      "end_sec": 18.0,
+      "text": "Semua langkahnya jelas dan aman, cocok banget buat pemula kayak kita."
+    },
+    {
+      "beat_id": "beat_04",
+      "scene_id": "scene_04",
+      "start_sec": 18.0,
+      "end_sec": 24.0,
+      "text": "Aku sudah coba dan hasilnya memuaskan, banyak teman juga pakai aplikasi ini."
+    },
+    {
+      "beat_id": "beat_05",
+      "scene_id": "scene_05",
+      "start_sec": 24.0,
+      "end_sec": 30.0,
+      "text": "Yuk, mulai investasi sekarang juga supaya masa depan lebih cerah! Klik link dan install aplikasinya, gampang dan terpercaya!"
+    }
+  ],
+  "estimated_total_duration_sec": 30.0
+}

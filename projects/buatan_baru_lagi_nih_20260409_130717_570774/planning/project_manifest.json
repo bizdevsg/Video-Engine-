@@ -1,0 +1,29 @@
+{
+  "project_id": "buatan_baru_lagi_nih_20260409_130717_570774",
+  "project_name": "buatan baru lagi nih",
+  "created_at": "2026-04-09T13:07:17",
+  "language": "id-ID",
+  "aspect_ratio": "9:16",
+  "target_platform": "tiktok",
+  "duration_target_sec": 30,
+  "brief": "Buat video UGC vertikal dengan rasio 9:16 durasi 30 detik untuk TikTok, gaya natural seperti direkam menggunakan smartphone. Video tanpa teks di layar (no in-frame text). Gunakan karakter dari asset yang sudah tersedia (tidak membuat karakter baru).\n\nAlur video:\nSeorang anak muda (pria atau wanita, gaya kasual) sedang duduk santai di kamar atau kafe, membuka HP dan terlihat sedikit frustrasi saat melihat aplikasi trading lama. Lalu dia menemukan aplikasi baru bernama SOLID. Ekspresi berubah jadi penasaran.\n\nCut ke close-up layar HP (tanpa teks overlay, hanya visual UI aplikasi yang modern dan clean), karakter terlihat lebih fokus dan mulai tersenyum. Tampilkan gestur sederhana seperti scroll, tap, dan reaksi puas.\n\nLanjut ke scene karakter berbicara langsung ke kamera (selfie style), menjelaskan secara santai dan relatable bahwa sekarang dia pakai aplikasi SOLID karena lebih simpel, cepat, dan nyaman digunakan. Gaya bicara seperti cerita ke teman, tidak terlalu formal.\n\nScene terakhir: karakter terlihat lebih percaya diri dan santai, menutup dengan ajakan halus untuk mencoba aplikasi tersebut.\n\nTone & gaya:\nNatural, autentik, seperti konten kreator TikTok. Pencahayaan soft dan realistis. Kamera sedikit handheld agar terasa UGC. Ekspresi harus relatable dan tidak berlebihan.\n\nAudio:\nGunakan voice over atau direct speaking dalam Bahasa Indonesia dengan tone santai dan conversational. Tanpa musik yang terlalu dominan, boleh ada background music ringan yang modern.",
+  "script_source": "generated_from_brief",
+  "script_text": "Kalau buat video ugc vertikal dengan rasio 9:16 durasi 30 detik untuk tiktok, gaya natural, kenapa masih produksi konten dengan workflow manual yang makan waktu?\nTim marketing sering kehabisan waktu karena harus nulis script, syuting host, revisi visual, lalu sinkronin voice over satu per satu.\nSekarang semuanya bisa dirangkai dari satu prompt: sistem menyusun script, memecah jadi scene, bikin brief visual, dan menyiapkan prompt image serta video yang konsisten.\nAsset karakter, style, dan brand rules dijaga tetap konsisten supaya setiap scene tetap terasa seperti satu creator yang sama.\nTinggal masukkan brief campaign, lalu engine ini siapkan materi produksi yang siap diteruskan ke generator image, video, dan voice over.",
+  "style_id": "style_ugc_clean_high_trust",
+  "voice_id": "voice_female_warm_id_01",
+  "main_character_id": "char_host_stacy_front",
+  "available_assets": [
+    "brand_logo_placeholder",
+    "char_host_stacy_closeup",
+    "char_host_stacy_front",
+    "char_host_stacy_fullshot",
+    "char_host_stacy_side",
+    "device_phone_generic_black_01"
+  ],
+  "rendering_policy": {
+    "image_mode": "image_to_video_anchor_first",
+    "video_mode": "scene_clip_per_shot",
+    "audio_mode": "tts_or_voice_clone_ready",
+    "qc_mode": "shot_level_retry"
+  }
+}

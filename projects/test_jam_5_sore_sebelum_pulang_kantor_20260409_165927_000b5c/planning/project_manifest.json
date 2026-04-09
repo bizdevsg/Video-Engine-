@@ -1,0 +1,29 @@
+{
+  "project_id": "test_jam_5_sore_sebelum_pulang_kantor_20260409_165927_000b5c",
+  "project_name": "test jam 5 sore sebelum pulang kantor",
+  "created_at": "2026-04-09T16:59:27",
+  "language": "id-ID",
+  "aspect_ratio": "9:16",
+  "target_platform": "tiktok",
+  "duration_target_sec": 30,
+  "brief": "Buat video UGC bergaya natural seperti konten TikTok, dengan tone santai, relatable, dan engaging. Gunakan format vertical 9:16 dengan durasi total 30 detik.\n\nKetentuan penting:\n\nGunakan karakter yang sudah tersedia (JANGAN diubah di setiap scene, harus konsisten).\nGunakan asset screenshot UI aplikasi SOLID yang sudah disediakan (jangan buat ulang UI).\nGaya video: seperti review jujur, bukan iklan formal.",
+  "script_source": "generated_from_brief",
+  "script_text": "Hai, aku Stacy! Aku mau cerita nih soal aplikasi SOLID yang aku pakai buat atur keuangan sehari-hari. Awalnya aku ragu, tapi ternyata gampang banget dipakai dan bikin aku lebih disiplin nabung. Lihat deh, ini tampilan aplikasinya yang simpel dan jelas banget. Aku suka banget fitur pengingat tagihan yang bikin aku nggak pernah telat bayar. Kalau kamu juga pengen keuangan lebih rapi tanpa ribet, coba deh SOLID. Link ada di bio ya!",
+  "style_id": "style_ugc_clean_high_trust",
+  "voice_id": "voice_female_warm_id_01",
+  "main_character_id": "char_host_stacy_front",
+  "available_assets": [
+    "brand_logo_placeholder",
+    "char_host_stacy_closeup",
+    "char_host_stacy_front",
+    "char_host_stacy_fullshot",
+    "char_host_stacy_side",
+    "device_phone_generic_black_01"
+  ],
+  "rendering_policy": {
+    "image_mode": "image_to_video_anchor_first",
+    "video_mode": "scene_clip_per_shot",
+    "audio_mode": "tts_or_voice_clone_ready",
+    "qc_mode": "shot_level_retry"
+  }
+}

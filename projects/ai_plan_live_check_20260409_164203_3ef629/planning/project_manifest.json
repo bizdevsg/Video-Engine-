@@ -1,0 +1,29 @@
+{
+  "project_id": "ai_plan_live_check_20260409_164203_3ef629",
+  "project_name": "ai_plan_live_check",
+  "created_at": "2026-04-09T16:42:03",
+  "language": "id-ID",
+  "aspect_ratio": "9:16",
+  "target_platform": "tiktok",
+  "duration_target_sec": 30,
+  "brief": "Bikin iklan UGC untuk aplikasi investasi pemula. Fokus trust, edukasi, dan CTA install",
+  "script_source": "generated_from_brief",
+  "script_text": "Hai, kamu yang baru mau mulai investasi! Aku juga dulu bingung, tapi sekarang aku pakai aplikasi ini yang gampang banget dipahami. Semua langkahnya jelas dan aman, cocok banget buat pemula kayak kita. Yuk, mulai investasi sekarang juga supaya masa depan lebih cerah! Klik link dan install aplikasinya, gampang dan terpercaya!",
+  "style_id": "style_ugc_clean_high_trust",
+  "voice_id": "voice_female_warm_id_01",
+  "main_character_id": "char_host_stacy_front",
+  "available_assets": [
+    "brand_logo_placeholder",
+    "char_host_stacy_closeup",
+    "char_host_stacy_front",
+    "char_host_stacy_fullshot",
+    "char_host_stacy_side",
+    "device_phone_generic_black_01"
+  ],
+  "rendering_policy": {
+    "image_mode": "image_to_video_anchor_first",
+    "video_mode": "scene_clip_per_shot",
+    "audio_mode": "tts_or_voice_clone_ready",
+    "qc_mode": "shot_level_retry"
+  }
+}

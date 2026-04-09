@@ -1,0 +1,62 @@
+[
+  {
+    "shot_id": "scene_01_shot_01",
+    "scene_id": "scene_01",
+    "prompt": "Preserve the exact identity and styling of A confident young female UGC creator, front-facing, realistic styling, suitable as the main host identity reference. Animate speaking directly to camera with a stopping-the-scroll expression with subtle handheld push-in. Keep motion realistic, edit-friendly, and consistent with the first frame. Duration target 3.5 seconds. Narration alignment: Hai, kamu yang baru mau mulai investasi!",
+    "negative_prompt": "no extra fingers, no distorted face, no fake logo, no unreadable UI, no chaotic camera movement, no cinematic over-stylization, dramatic costume changes, different face identity"
+  },
+  {
+    "shot_id": "scene_01_shot_02",
+    "scene_id": "scene_01",
+    "prompt": "Preserve the exact identity and styling of A confident young female UGC creator, front-facing, realistic styling, suitable as the main host identity reference. Animate holding a scroll-stopping expression for a strong cover frame with minimal face motion for a strong hold frame. Keep motion realistic, edit-friendly, and consistent with the first frame. Duration target 1.5 seconds. Narration alignment: Hai, kamu yang baru mau mulai investasi!",
+    "negative_prompt": "no extra fingers, no distorted face, no fake logo, no unreadable UI, no chaotic camera movement, no cinematic over-stylization, dramatic costume changes, different face identity, fake unreadable logo, distorted logo proportions"
+  },
+  {
+    "shot_id": "scene_02_shot_01",
+    "scene_id": "scene_02",
+    "prompt": "Preserve the exact identity and styling of A confident young female UGC creator, front-facing, realistic styling, suitable as the main host identity reference. Animate explaining the manual production struggle with believable frustration with slight handheld drift. Keep motion realistic, edit-friendly, and consistent with the first frame. Duration target 4.9 seconds. Narration alignment: Aku juga dulu bingung, tapi sekarang aku pakai aplikasi ini yang gampang banget dipahami.",
+    "negative_prompt": "no extra fingers, no distorted face, no fake logo, no unreadable UI, no chaotic camera movement, no cinematic over-stylization, dramatic costume changes, different face identity"
+  },
+  {
+    "shot_id": "scene_02_shot_02",
+    "scene_id": "scene_02",
+    "prompt": "Preserve the exact identity and styling of A confident young female UGC creator, front-facing, realistic styling, suitable as the main host identity reference. Animate visualizing the manual workflow friction through creator desk b-roll with slow lateral move across the workspace. Keep motion realistic, edit-friendly, and consistent with the first frame. Duration target 2.1 seconds. Narration alignment: Aku juga dulu bingung, tapi sekarang aku pakai aplikasi ini yang gampang banget dipahami.",
+    "negative_prompt": "no extra fingers, no distorted face, no fake logo, no unreadable UI, no chaotic camera movement, no cinematic over-stylization, dramatic costume changes, different face identity, fake unreadable logo, distorted logo proportions"
+  },
+  {
+    "shot_id": "scene_03_shot_01",
+    "scene_id": "scene_03",
+    "prompt": "Preserve the exact identity and styling of A confident young female UGC creator, front-facing, realistic styling, suitable as the main host identity reference. Animate showing how the automation flow replaces manual work with steady creator-style hand movement. Keep motion realistic, edit-friendly, and consistent with the first frame. Duration target 4.2 seconds. Narration alignment: Semua langkahnya jelas dan aman, cocok banget buat pemula kayak kita.",
+    "negative_prompt": "no extra fingers, no distorted face, no fake logo, no unreadable UI, no chaotic camera movement, no cinematic over-stylization, dramatic costume changes, different face identity, tablet proportions, deformed phone"
+  },
+  {
+    "shot_id": "scene_03_shot_02",
+    "scene_id": "scene_03",
+    "prompt": "Preserve the exact identity and styling of a confident UGC creator. Animate revealing the automated workflow through device-led support visuals with deliberate device interaction. Keep motion realistic, edit-friendly, and consistent with the first frame. Duration target 1.8 seconds. Narration alignment: Semua langkahnya jelas dan aman, cocok banget buat pemula kayak kita.",
+    "negative_prompt": "no extra fingers, no distorted face, no fake logo, no unreadable UI, no chaotic camera movement, no cinematic over-stylization, tablet proportions, deformed phone, fake unreadable logo, distorted logo proportions"
+  },
+  {
+    "shot_id": "scene_04_shot_01",
+    "scene_id": "scene_04",
+    "prompt": "Preserve the exact identity and styling of A confident young female UGC creator, front-facing, realistic styling, suitable as the main host identity reference. Animate demonstrating consistency across script, visuals, and voice with controlled handheld micro-movement. Keep motion realistic, edit-friendly, and consistent with the first frame. Duration target 4.2 seconds. Narration alignment: Aku sudah coba dan hasilnya memuaskan, banyak teman juga pakai aplikasi ini.",
+    "negative_prompt": "no extra fingers, no distorted face, no fake logo, no unreadable UI, no chaotic camera movement, no cinematic over-stylization, dramatic costume changes, different face identity, tablet proportions, deformed phone"
+  },
+  {
+    "shot_id": "scene_04_shot_02",
+    "scene_id": "scene_04",
+    "prompt": "Preserve the exact identity and styling of a confident UGC creator. Animate showing consistent assets and process continuity in support b-roll with clean product and interface reveal. Keep motion realistic, edit-friendly, and consistent with the first frame. Duration target 1.8 seconds. Narration alignment: Aku sudah coba dan hasilnya memuaskan, banyak teman juga pakai aplikasi ini.",
+    "negative_prompt": "no extra fingers, no distorted face, no fake logo, no unreadable UI, no chaotic camera movement, no cinematic over-stylization, tablet proportions, deformed phone, fake unreadable logo, distorted logo proportions"
+  },
+  {
+    "shot_id": "scene_05_shot_01",
+    "scene_id": "scene_05",
+    "prompt": "Preserve the exact identity and styling of A confident young female UGC creator, front-facing, realistic styling, suitable as the main host identity reference. Animate delivering a clear invitation to try the system with gentle push-in toward the final line. Keep motion realistic, edit-friendly, and consistent with the first frame. Duration target 4.2 seconds. Narration alignment: Yuk, mulai investasi sekarang juga supaya masa depan lebih cerah! Klik link dan install aplikasinya, gampang dan terpercaya!",
+    "negative_prompt": "no extra fingers, no distorted face, no fake logo, no unreadable UI, no chaotic camera movement, no cinematic over-stylization, dramatic costume changes, different face identity, tablet proportions, deformed phone"
+  },
+  {
+    "shot_id": "scene_05_shot_02",
+    "scene_id": "scene_05",
+    "prompt": "Preserve the exact identity and styling of a confident UGC creator. Animate supporting the final invitation with branded closing visuals with light logo reveal and settle. Keep motion realistic, edit-friendly, and consistent with the first frame. Duration target 1.8 seconds. Narration alignment: Yuk, mulai investasi sekarang juga supaya masa depan lebih cerah! Klik link dan install aplikasinya, gampang dan terpercaya!",
+    "negative_prompt": "no extra fingers, no distorted face, no fake logo, no unreadable UI, no chaotic camera movement, no cinematic over-stylization, tablet proportions, deformed phone, fake unreadable logo, distorted logo proportions"
+  }
+]

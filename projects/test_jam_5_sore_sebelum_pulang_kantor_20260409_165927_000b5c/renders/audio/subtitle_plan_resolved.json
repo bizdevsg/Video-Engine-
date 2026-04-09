@@ -1,0 +1,32 @@
+[
+  {
+    "scene_id": "scene_01",
+    "start_sec": 0.0,
+    "end_sec": 4.3,
+    "text": "Hai, aku Stacy! Aku mau cerita nih soal aplikasi SOLID yang aku pakai buat atur keuangan sehari-hari."
+  },
+  {
+    "scene_id": "scene_02",
+    "start_sec": 4.3,
+    "end_sec": 8.6,
+    "text": "Awalnya aku ragu, tapi ternyata gampang banget dipakai dan bikin aku lebih disiplin nabung."
+  },
+  {
+    "scene_id": "scene_03",
+    "start_sec": 8.6,
+    "end_sec": 12.9,
+    "text": "Lihat deh, ini tampilan aplikasinya yang simpel dan jelas banget."
+  },
+  {
+    "scene_id": "scene_04",
+    "start_sec": 12.9,
+    "end_sec": 17.2,
+    "text": "Aku suka banget fitur pengingat tagihan yang bikin aku nggak pernah telat bayar."
+  },
+  {
+    "scene_id": "scene_05",
+    "start_sec": 17.2,
+    "end_sec": 24.2,
+    "text": "Kalau kamu juga pengen keuangan lebih rapi tanpa ribet, coba deh SOLID. Link ada di bio ya!"
+  }
+]

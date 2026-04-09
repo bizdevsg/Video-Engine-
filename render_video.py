@@ -112,11 +112,16 @@ def render_project_video(
         final_dir / "render_summary.json",
         {
             "project_id": project_manifest["project_id"],
+            "provider": "local_pipeline",
             "video_path": str(output_path),
             "duration_sec": round(cursor, 2),
             "fps": fps,
             "resolution": {"width": size[0], "height": size[1]},
             "voice": voice,
+            "audio_path": str(audio_dir / "voiceover_v1.wav") if (audio_dir / "voiceover_v1.wav").exists() else None,
+            "subtitle_path": str(audio_dir / "subtitle_plan_resolved.json"),
+            "video_download_url": f"/api/projects/{project_manifest['project_id']}/video",
+            "audio_download_url": f"/api/projects/{project_manifest['project_id']}/audio" if (audio_dir / "voiceover_v1.wav").exists() else None,
         },
     )
     return {

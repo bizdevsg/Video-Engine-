@@ -10,13 +10,13 @@ Video Engine adalah generator konten UGC yang saat ini punya:
 Install dependency:
 
 ```powershell
-pip install -r requirements.txt
+.\.venv\Scripts\python -m pip install -r requirements.txt
 ```
 
 Jalankan API server:
 
 ```powershell
-python -m uvicorn backend.api.app:app --reload --host 127.0.0.1 --port 8000
+.\.venv\Scripts\python -m uvicorn backend.api.app:app --reload --host 127.0.0.1 --port 8000
 ```
 
 Endpoint utama:
@@ -34,8 +34,19 @@ Contoh payload generate:
   "brief": "Iklan AI untuk bisnis kuliner",
   "project_name": "campaign_kuliner",
   "platform": "tiktok",
-  "render_video": false
+  "render_video": true,
+  "video_provider": "sora-2",
+  "video_model": "sora-2"
 }
+```
+
+Kalau `video_provider` diisi `sora-2`, backend akan memakai OpenAI Sora-2 dan membaca `OPENAI_API_KEY` dari `backend/.env`.
+
+Format `backend/.env`:
+
+```powershell
+OPENAI_API_KEY=sk-proj-...
+ALLOWED_ORIGINS=http://localhost:5173,http://127.0.0.1:5173
 ```
 
 ## Frontend

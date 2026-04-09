@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:06,900
+Kalau buat video ugc vertikal dengan rasio 9:16 durasi 30 detik untuk tiktok, gaya natural, kenapa masih produksi konten dengan workflow manual yang makan waktu?
+
+2
+00:00:06,900 --> 00:00:11,200
+Tim marketing sering kehabisan waktu karena harus nulis script, syuting host, revisi visual, lalu sinkronin voice over satu per satu.
+
+3
+00:00:11,200 --> 00:00:17,900
+Sekarang semuanya bisa dirangkai dari satu prompt: sistem menyusun script, memecah jadi scene, bikin brief visual, dan menyiapkan prompt image serta video yang konsisten.
+
+4
+00:00:17,900 --> 00:00:22,200
+Asset karakter, style, dan brand rules dijaga tetap konsisten supaya setiap scene tetap terasa seperti satu creator yang sama.
+
+5
+00:00:22,200 --> 00:00:26,500
+Tinggal masukkan brief campaign, lalu engine ini siapkan materi produksi yang siap diteruskan ke generator image, video, dan voice over.

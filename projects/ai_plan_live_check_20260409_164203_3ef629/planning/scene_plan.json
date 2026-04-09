@@ -1,0 +1,86 @@
+[
+  {
+    "scene_id": "scene_01",
+    "order": 1,
+    "purpose": "hook",
+    "narration_text": "Hai, kamu yang baru mau mulai investasi!",
+    "scene_brief": "Host Stacy tampil di depan kamera dengan ekspresi ramah dan antusias, latar belakang sederhana dan terang.",
+    "scene_visual_intent": "Close-up wajah host dengan pencahayaan natural untuk membangun kedekatan dan kepercayaan.",
+    "duration_target_sec": 5.0,
+    "primary_shot_type": "talking_head_phone_style",
+    "asset_priority": [
+      "char_host_stacy_front"
+    ],
+    "platform_framing": "vertical 9:16",
+    "start_sec": 0.0,
+    "end_sec": 5.0
+  },
+  {
+    "scene_id": "scene_02",
+    "order": 2,
+    "purpose": "pain_point",
+    "narration_text": "Aku juga dulu bingung, tapi sekarang aku pakai aplikasi ini yang gampang banget dipahami.",
+    "scene_brief": "Host Stacy menunjukkan layar ponsel dengan aplikasi investasi terbuka, sambil menjelaskan dengan bahasa yang mudah dimengerti.",
+    "scene_visual_intent": "Tampilan layar ponsel jelas, fokus pada antarmuka aplikasi yang sederhana dan user-friendly.",
+    "duration_target_sec": 7.0,
+    "primary_shot_type": "talking_head_confessional",
+    "asset_priority": [
+      "char_host_stacy_front"
+    ],
+    "platform_framing": "vertical 9:16",
+    "start_sec": 5.0,
+    "end_sec": 12.0
+  },
+  {
+    "scene_id": "scene_03",
+    "order": 3,
+    "purpose": "solution",
+    "narration_text": "Semua langkahnya jelas dan aman, cocok banget buat pemula kayak kita.",
+    "scene_brief": "Host Stacy menjelaskan fitur keamanan dan kemudahan aplikasi, dengan animasi ringan yang menampilkan ikon keamanan dan tutorial singkat.",
+    "scene_visual_intent": "Animasi overlay yang mendukung klaim keamanan dan edukasi, memperkuat pesan kepercayaan.",
+    "duration_target_sec": 6.0,
+    "primary_shot_type": "device_demo_talking_head",
+    "asset_priority": [
+      "char_host_stacy_front",
+      "device_phone_generic_black_01"
+    ],
+    "platform_framing": "vertical 9:16",
+    "start_sec": 12.0,
+    "end_sec": 18.0
+  },
+  {
+    "scene_id": "scene_04",
+    "order": 4,
+    "purpose": "proof",
+    "narration_text": "Aku sudah coba dan hasilnya memuaskan, banyak teman juga pakai aplikasi ini.",
+    "scene_brief": "Host Stacy berbicara sambil menunjukkan testimoni singkat dari pengguna lain yang puas, ditampilkan sebagai teks atau pop-up di layar.",
+    "scene_visual_intent": "Testimoni pengguna dengan tampilan clean dan terpercaya, memperkuat bukti sosial.",
+    "duration_target_sec": 6.0,
+    "primary_shot_type": "creator_explainer_with_cutaways",
+    "asset_priority": [
+      "char_host_stacy_front",
+      "device_phone_generic_black_01"
+    ],
+    "platform_framing": "vertical 9:16",
+    "start_sec": 18.0,
+    "end_sec": 24.0
+  },
+  {
+    "scene_id": "scene_05",
+    "order": 5,
+    "purpose": "cta",
+    "narration_text": "Yuk, mulai investasi sekarang juga supaya masa depan lebih cerah! Klik link dan install aplikasinya, gampang dan terpercaya!",
+    "scene_brief": "Host Stacy mengajak dengan gesture mengundang, diakhiri dengan tampilan tombol install aplikasi dan logo aplikasi di layar.",
+    "scene_visual_intent": "Call-to-action yang jelas dan menarik, dengan tombol install yang mudah dikenali dan warna kontras.",
+    "duration_target_sec": 6.0,
+    "primary_shot_type": "direct_to_camera_cta",
+    "asset_priority": [
+      "char_host_stacy_front",
+      "device_phone_generic_black_01",
+      "brand_logo_placeholder"
+    ],
+    "platform_framing": "vertical 9:16",
+    "start_sec": 24.0,
+    "end_sec": 30.0
+  }
+]

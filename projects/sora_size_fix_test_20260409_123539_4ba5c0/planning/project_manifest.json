@@ -1,0 +1,29 @@
+{
+  "project_id": "sora_size_fix_test_20260409_123539_4ba5c0",
+  "project_name": "sora_size_fix_test",
+  "created_at": "2026-04-09T12:35:39",
+  "language": "id-ID",
+  "aspect_ratio": "9:16",
+  "target_platform": "tiktok",
+  "duration_target_sec": 30,
+  "brief": "Bikin video iklan UGC untuk aplikasi SOLID.",
+  "script_source": "generated_from_brief",
+  "script_text": "Kalau bikin video iklan ugc untuk aplikasi solid, kenapa masih produksi konten dengan workflow manual yang makan waktu?\nTim marketing sering kehabisan waktu karena harus nulis script, syuting host, revisi visual, lalu sinkronin voice over satu per satu.\nSekarang semuanya bisa dirangkai dari satu prompt: sistem menyusun script, memecah jadi scene, bikin brief visual, dan menyiapkan prompt image serta video yang konsisten.\nAsset karakter, style, dan brand rules dijaga tetap konsisten supaya setiap scene tetap terasa seperti satu creator yang sama.\nTinggal masukkan brief campaign, lalu engine ini siapkan materi produksi yang siap diteruskan ke generator image, video, dan voice over.",
+  "style_id": "style_ugc_clean_high_trust",
+  "voice_id": "voice_female_warm_id_01",
+  "main_character_id": "char_host_stacy_front",
+  "available_assets": [
+    "brand_logo_placeholder",
+    "char_host_stacy_closeup",
+    "char_host_stacy_front",
+    "char_host_stacy_fullshot",
+    "char_host_stacy_side",
+    "device_phone_generic_black_01"
+  ],
+  "rendering_policy": {
+    "image_mode": "image_to_video_anchor_first",
+    "video_mode": "scene_clip_per_shot",
+    "audio_mode": "tts_or_voice_clone_ready",
+    "qc_mode": "shot_level_retry"
+  }
+}

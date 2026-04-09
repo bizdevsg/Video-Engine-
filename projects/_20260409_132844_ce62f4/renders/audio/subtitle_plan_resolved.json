@@ -1,0 +1,32 @@
+[
+  {
+    "scene_id": "scene_01",
+    "start_sec": 0.0,
+    "end_sec": 6.9,
+    "text": "Kalau buat video ugc vertikal dengan rasio 9:16 durasi 30 detik untuk tiktok, gaya natural, kenapa masih produksi konten dengan workflow manual yang makan waktu?"
+  },
+  {
+    "scene_id": "scene_02",
+    "start_sec": 6.9,
+    "end_sec": 11.2,
+    "text": "Tim marketing sering kehabisan waktu karena harus nulis script, syuting host, revisi visual, lalu sinkronin voice over satu per satu."
+  },
+  {
+    "scene_id": "scene_03",
+    "start_sec": 11.2,
+    "end_sec": 17.9,
+    "text": "Sekarang semuanya bisa dirangkai dari satu prompt: sistem menyusun script, memecah jadi scene, bikin brief visual, dan menyiapkan prompt image serta video yang konsisten."
+  },
+  {
+    "scene_id": "scene_04",
+    "start_sec": 17.9,
+    "end_sec": 22.2,
+    "text": "Asset karakter, style, dan brand rules dijaga tetap konsisten supaya setiap scene tetap terasa seperti satu creator yang sama."
+  },
+  {
+    "scene_id": "scene_05",
+    "start_sec": 22.2,
+    "end_sec": 26.5,
+    "text": "Tinggal masukkan brief campaign, lalu engine ini siapkan materi produksi yang siap diteruskan ke generator image, video, dan voice over."
+  }
+]

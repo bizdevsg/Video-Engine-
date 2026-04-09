@@ -1,0 +1,75 @@
+{
+  "provider": "openai_sora",
+  "model": "sora-2",
+  "project_id": "_20260409_132844_ce62f4",
+  "video_path": "F:\\VIDEO ENGINE\\projects\\_20260409_132844_ce62f4\\renders\\final\\_20260409_132844_ce62f4.mp4",
+  "duration_sec": 26.5,
+  "scene_count": 5,
+  "voice": "id-ID-GadisNeural",
+  "audio_path": "F:\\VIDEO ENGINE\\projects\\_20260409_132844_ce62f4\\renders\\audio\\voiceover.wav",
+  "audio_duration_sec": 56.85,
+  "subtitle_path": "F:\\VIDEO ENGINE\\projects\\_20260409_132844_ce62f4\\renders\\audio\\subtitle.srt",
+  "clips": [
+    {
+      "scene_id": "scene_01",
+      "prompt": "Create a tiktok UGC video scene for char_host_stacy_front. Lock identity to the same exact creator across all scenes. Keep face shape, hair, age range, skin tone, and wardrobe family consistent. No identity drift, no different person, no costume swap. Use the provided reference image as the canonical host identity. Brand-safe composition only. Style: style_ugc_clean_high_trust. Required assets: char_host_stacy_front. Narration intent: Kalau buat video ugc vertikal dengan rasio 9:16 durasi 30 detik untuk tiktok, gaya natural, kenapa masih produksi konten dengan workflow manual yang makan waktu?. Make the first frame clear, natural, high-trust, and edit-friendly.",
+      "requested_seconds": 6.9,
+      "model_seconds": 8,
+      "size": "720x1280",
+      "output_path": "F:\\VIDEO ENGINE\\projects\\_20260409_132844_ce62f4\\renders\\clips_sora\\scene_01.mp4",
+      "video_id": "video_69d7471f25f88191af07ffe56ce8614d004ace94adfb47a6",
+      "status": "completed",
+      "clip_download_url": "/api/projects/_20260409_132844_ce62f4/clips/scene_01"
+    },
+    {
+      "scene_id": "scene_02",
+      "prompt": "Create a tiktok UGC video scene for char_host_stacy_front. Lock identity to the same exact creator across all scenes. Keep face shape, hair, age range, skin tone, and wardrobe family consistent. No identity drift, no different person, no costume swap. Use the provided reference image as the canonical host identity. Brand-safe composition only. Style: style_ugc_clean_high_trust. Required assets: char_host_stacy_front. Narration intent: Tim marketing sering kehabisan waktu karena harus nulis script, syuting host, revisi visual, lalu sinkronin voice over satu per satu.. Make the first frame clear, natural, high-trust, and edit-friendly.",
+      "requested_seconds": 5.6,
+      "model_seconds": 4,
+      "size": "720x1280",
+      "output_path": "F:\\VIDEO ENGINE\\projects\\_20260409_132844_ce62f4\\renders\\clips_sora\\scene_02.mp4",
+      "video_id": "video_69d747d04a648191904960789c8c9fa2023a0a5ab2555479",
+      "status": "completed",
+      "clip_download_url": "/api/projects/_20260409_132844_ce62f4/clips/scene_02"
+    },
+    {
+      "scene_id": "scene_03",
+      "prompt": "Create a tiktok UGC video scene for char_host_stacy_front. Lock identity to the same exact creator across all scenes. Keep face shape, hair, age range, skin tone, and wardrobe family consistent. No identity drift, no different person, no costume swap. Use the provided reference image as the canonical host identity. Brand-safe composition only. Style: style_ugc_clean_high_trust. Required assets: char_host_stacy_front, device_phone_generic_black_01. Narration intent: Sekarang semuanya bisa dirangkai dari satu prompt: sistem menyusun script, memecah jadi scene, bikin brief visual, dan menyiapkan prompt image serta video yang konsisten.. Make the first frame clear, natural, high-trust, and edit-friendly.",
+      "requested_seconds": 6.7,
+      "model_seconds": 8,
+      "size": "720x1280",
+      "output_path": "F:\\VIDEO ENGINE\\projects\\_20260409_132844_ce62f4\\renders\\clips_sora\\scene_03.mp4",
+      "video_id": "video_69d74836978c81919f7915722c1b49fc0bc0a43a09006158",
+      "status": "completed",
+      "clip_download_url": "/api/projects/_20260409_132844_ce62f4/clips/scene_03"
+    },
+    {
+      "scene_id": "scene_04",
+      "prompt": "Create a tiktok UGC video scene for char_host_stacy_front. Lock identity to the same exact creator across all scenes. Keep face shape, hair, age range, skin tone, and wardrobe family consistent. No identity drift, no different person, no costume swap. Use the provided reference image as the canonical host identity. Brand-safe composition only. Style: style_ugc_clean_high_trust. Required assets: char_host_stacy_front, device_phone_generic_black_01. Narration intent: Asset karakter, style, dan brand rules dijaga tetap konsisten supaya setiap scene tetap terasa seperti satu creator yang sama.. Make the first frame clear, natural, high-trust, and edit-friendly.",
+      "requested_seconds": 5.3,
+      "model_seconds": 4,
+      "size": "720x1280",
+      "output_path": "F:\\VIDEO ENGINE\\projects\\_20260409_132844_ce62f4\\renders\\clips_sora\\scene_04.mp4",
+      "video_id": "video_69d748f207448193ab7c5ffb96dc52b70c9b8b30a2318247",
+      "status": "completed",
+      "clip_download_url": "/api/projects/_20260409_132844_ce62f4/clips/scene_04"
+    },
+    {
+      "scene_id": "scene_05",
+      "prompt": "Create a tiktok UGC video scene for char_host_stacy_front. Lock identity to the same exact creator across all scenes. Keep face shape, hair, age range, skin tone, and wardrobe family consistent. No identity drift, no different person, no costume swap. Use the provided reference image as the canonical host identity. Brand-safe composition only. Style: style_ugc_clean_high_trust. Required assets: char_host_stacy_front, device_phone_generic_black_01, brand_logo_placeholder. Narration intent: Tinggal masukkan brief campaign, lalu engine ini siapkan materi produksi yang siap diteruskan ke generator image, video, dan voice over.. Make the first frame clear, natural, high-trust, and edit-friendly.",
+      "requested_seconds": 5.5,
+      "model_seconds": 4,
+      "size": "720x1280",
+      "output_path": "F:\\VIDEO ENGINE\\projects\\_20260409_132844_ce62f4\\renders\\clips_sora\\scene_05.mp4",
+      "video_id": "video_69d7495a128881938b4fd0ac19dc75a70a2cd329449b95de",
+      "status": "completed",
+      "clip_download_url": "/api/projects/_20260409_132844_ce62f4/clips/scene_05"
+    }
+  ],
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "video_download_url": "/api/projects/_20260409_132844_ce62f4/video",
+  "audio_download_url": "/api/projects/_20260409_132844_ce62f4/audio"
+}

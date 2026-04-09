@@ -1,0 +1,42 @@
+{
+  "creative_intent": "Membangun kepercayaan dan edukasi bagi pemula untuk mulai investasi dengan aplikasi yang mudah dan terpercaya, serta mengajak mereka untuk segera menginstall aplikasi tersebut.",
+  "script_text": "Hai, kamu yang baru mau mulai investasi! Aku juga dulu bingung, tapi sekarang aku pakai aplikasi ini yang gampang banget dipahami. Semua langkahnya jelas dan aman, cocok banget buat pemula kayak kita. Yuk, mulai investasi sekarang juga supaya masa depan lebih cerah! Klik link dan install aplikasinya, gampang dan terpercaya!",
+  "beats": [
+    {
+      "intent": "hook",
+      "text": "Hai, kamu yang baru mau mulai investasi!",
+      "duration_sec": 5.0,
+      "scene_brief": "Host Stacy tampil di depan kamera dengan ekspresi ramah dan antusias, latar belakang sederhana dan terang.",
+      "visual_intent": "Close-up wajah host dengan pencahayaan natural untuk membangun kedekatan dan kepercayaan."
+    },
+    {
+      "intent": "pain_point",
+      "text": "Aku juga dulu bingung, tapi sekarang aku pakai aplikasi ini yang gampang banget dipahami.",
+      "duration_sec": 7.0,
+      "scene_brief": "Host Stacy menunjukkan layar ponsel dengan aplikasi investasi terbuka, sambil menjelaskan dengan bahasa yang mudah dimengerti.",
+      "visual_intent": "Tampilan layar ponsel jelas, fokus pada antarmuka aplikasi yang sederhana dan user-friendly."
+    },
+    {
+      "intent": "solution",
+      "text": "Semua langkahnya jelas dan aman, cocok banget buat pemula kayak kita.",
+      "duration_sec": 6.0,
+      "scene_brief": "Host Stacy menjelaskan fitur keamanan dan kemudahan aplikasi, dengan animasi ringan yang menampilkan ikon keamanan dan tutorial singkat.",
+      "visual_intent": "Animasi overlay yang mendukung klaim keamanan dan edukasi, memperkuat pesan kepercayaan."
+    },
+    {
+      "intent": "proof",
+      "text": "Aku sudah coba dan hasilnya memuaskan, banyak teman juga pakai aplikasi ini.",
+      "duration_sec": 6.0,
+      "scene_brief": "Host Stacy berbicara sambil menunjukkan testimoni singkat dari pengguna lain yang puas, ditampilkan sebagai teks atau pop-up di layar.",
+      "visual_intent": "Testimoni pengguna dengan tampilan clean dan terpercaya, memperkuat bukti sosial."
+    },
+    {
+      "intent": "cta",
+      "text": "Yuk, mulai investasi sekarang juga supaya masa depan lebih cerah! Klik link dan install aplikasinya, gampang dan terpercaya!",
+      "duration_sec": 6.0,
+      "scene_brief": "Host Stacy mengajak dengan gesture mengundang, diakhiri dengan tampilan tombol install aplikasi dan logo aplikasi di layar.",
+      "visual_intent": "Call-to-action yang jelas dan menarik, dengan tombol install yang mudah dikenali dan warna kontras."
+    }
+  ],
+  "source_model": "gpt-4.1-mini"
+}

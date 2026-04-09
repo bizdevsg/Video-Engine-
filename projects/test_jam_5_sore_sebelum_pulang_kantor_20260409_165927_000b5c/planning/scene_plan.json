@@ -1,0 +1,86 @@
+[
+  {
+    "scene_id": "scene_01",
+    "order": 1,
+    "purpose": "hook",
+    "narration_text": "Hai, aku Stacy! Aku mau cerita nih soal aplikasi SOLID yang aku pakai buat atur keuangan sehari-hari.",
+    "scene_brief": "Stacy berbicara langsung ke kamera dengan ekspresi santai dan ramah, latar belakang ruangan rumah yang sederhana.",
+    "scene_visual_intent": "Close-up wajah Stacy, natural lighting, fokus pada ekspresi yang relatable dan jujur.",
+    "duration_target_sec": 5.0,
+    "primary_shot_type": "talking_head_phone_style",
+    "asset_priority": [
+      "char_host_stacy_front"
+    ],
+    "platform_framing": "vertical 9:16",
+    "start_sec": 0.0,
+    "end_sec": 5.0
+  },
+  {
+    "scene_id": "scene_02",
+    "order": 2,
+    "purpose": "pain_point",
+    "narration_text": "Awalnya aku ragu, tapi ternyata gampang banget dipakai dan bikin aku lebih disiplin nabung.",
+    "scene_brief": "Stacy melanjutkan cerita sambil menunjukkan ekspresi sedikit ragu lalu berubah yakin.",
+    "scene_visual_intent": "Medium shot Stacy, ekspresi berubah dari ragu ke percaya diri, natural gesture tangan.",
+    "duration_target_sec": 6.0,
+    "primary_shot_type": "talking_head_confessional",
+    "asset_priority": [
+      "char_host_stacy_front"
+    ],
+    "platform_framing": "vertical 9:16",
+    "start_sec": 5.0,
+    "end_sec": 11.0
+  },
+  {
+    "scene_id": "scene_03",
+    "order": 3,
+    "purpose": "solution",
+    "narration_text": "Lihat deh, ini tampilan aplikasinya yang simpel dan jelas banget.",
+    "scene_brief": "Tampilan layar ponsel dengan screenshot UI aplikasi SOLID, Stacy menunjuk layar sambil menjelaskan.",
+    "scene_visual_intent": "Close-up layar ponsel dengan UI SOLID yang sudah disediakan, overlay teks singkat yang menonjolkan fitur utama.",
+    "duration_target_sec": 6.0,
+    "primary_shot_type": "device_demo_talking_head",
+    "asset_priority": [
+      "char_host_stacy_front",
+      "device_phone_generic_black_01"
+    ],
+    "platform_framing": "vertical 9:16",
+    "start_sec": 11.0,
+    "end_sec": 17.0
+  },
+  {
+    "scene_id": "scene_04",
+    "order": 4,
+    "purpose": "proof",
+    "narration_text": "Aku suka banget fitur pengingat tagihan yang bikin aku nggak pernah telat bayar.",
+    "scene_brief": "Stacy kembali ke kamera sambil tersenyum dan menunjukkan gesture jempol ke atas.",
+    "scene_visual_intent": "Close-up wajah Stacy dengan ekspresi puas dan gesture positif, background tetap konsisten.",
+    "duration_target_sec": 6.0,
+    "primary_shot_type": "creator_explainer_with_cutaways",
+    "asset_priority": [
+      "char_host_stacy_front",
+      "device_phone_generic_black_01"
+    ],
+    "platform_framing": "vertical 9:16",
+    "start_sec": 17.0,
+    "end_sec": 23.0
+  },
+  {
+    "scene_id": "scene_05",
+    "order": 5,
+    "purpose": "cta",
+    "narration_text": "Kalau kamu juga pengen keuangan lebih rapi tanpa ribet, coba deh SOLID. Link ada di bio ya!",
+    "scene_brief": "Stacy mengakhiri video dengan ajakan yang ramah dan santai, menunjuk ke arah bawah layar sebagai simbol link di bio.",
+    "scene_visual_intent": "Medium shot Stacy dengan senyum hangat, teks CTA muncul di layar bawah, natural lighting.",
+    "duration_target_sec": 7.0,
+    "primary_shot_type": "direct_to_camera_cta",
+    "asset_priority": [
+      "char_host_stacy_front",
+      "device_phone_generic_black_01",
+      "brand_logo_placeholder"
+    ],
+    "platform_framing": "vertical 9:16",
+    "start_sec": 23.0,
+    "end_sec": 30.0
+  }
+]

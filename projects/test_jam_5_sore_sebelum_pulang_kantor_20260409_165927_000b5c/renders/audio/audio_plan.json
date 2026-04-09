@@ -1,0 +1,104 @@
+{
+  "voice_id": "voice_female_warm_id_01",
+  "voice_profile": {
+    "label": "Warm Female Indonesian VO",
+    "language": "id-ID",
+    "tone": "warm, confident, creator-style",
+    "delivery": "clear spoken Indonesian with social ad pacing"
+  },
+  "speech_timing": [
+    {
+      "beat_id": "beat_01",
+      "emotion": "energetic",
+      "pace": "fast",
+      "pause_after_ms": 300,
+      "emphasis_words": [
+        "sehari-hari",
+        "aplikasi",
+        "keuangan"
+      ]
+    },
+    {
+      "beat_id": "beat_02",
+      "emotion": "empathetic",
+      "pace": "medium",
+      "pause_after_ms": 300,
+      "emphasis_words": [
+        "disiplin",
+        "ternyata",
+        "Awalnya"
+      ]
+    },
+    {
+      "beat_id": "beat_03",
+      "emotion": "confident",
+      "pace": "medium_fast",
+      "pause_after_ms": 300,
+      "emphasis_words": [
+        "aplikasinya",
+        "tampilan",
+        "banget"
+      ]
+    },
+    {
+      "beat_id": "beat_04",
+      "emotion": "assured",
+      "pace": "medium",
+      "pause_after_ms": 300,
+      "emphasis_words": [
+        "pengingat",
+        "tagihan",
+        "banget"
+      ]
+    },
+    {
+      "beat_id": "beat_05",
+      "emotion": "encouraging",
+      "pace": "medium_slow",
+      "pause_after_ms": 450,
+      "emphasis_words": [
+        "keuangan",
+        "pengen",
+        "Kalau"
+      ]
+    }
+  ],
+  "subtitle_plan": [
+    {
+      "beat_id": "beat_01",
+      "scene_id": "scene_01",
+      "start_sec": 0.0,
+      "end_sec": 5.0,
+      "text": "Hai, aku Stacy! Aku mau cerita nih soal aplikasi SOLID yang aku pakai buat atur keuangan sehari-hari."
+    },
+    {
+      "beat_id": "beat_02",
+      "scene_id": "scene_02",
+      "start_sec": 5.0,
+      "end_sec": 11.0,
+      "text": "Awalnya aku ragu, tapi ternyata gampang banget dipakai dan bikin aku lebih disiplin nabung."
+    },
+    {
+      "beat_id": "beat_03",
+      "scene_id": "scene_03",
+      "start_sec": 11.0,
+      "end_sec": 17.0,
+      "text": "Lihat deh, ini tampilan aplikasinya yang simpel dan jelas banget."
+    },
+    {
+      "beat_id": "beat_04",
+      "scene_id": "scene_04",
+      "start_sec": 17.0,
+      "end_sec": 23.0,
+      "text": "Aku suka banget fitur pengingat tagihan yang bikin aku nggak pernah telat bayar."
+    },
+    {
+      "beat_id": "beat_05",
+      "scene_id": "scene_05",
+      "start_sec": 23.0,
+      "end_sec": 30.0,
+      "text": "Kalau kamu juga pengen keuangan lebih rapi tanpa ribet, coba deh SOLID. Link ada di bio ya!"
+    }
+  ],
+  "estimated_total_duration_sec": 30.0
+}

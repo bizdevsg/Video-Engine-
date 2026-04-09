@@ -1,0 +1,83 @@
+{
+  "script_text": "Hai, aku Stacy! Aku mau cerita nih soal aplikasi SOLID yang aku pakai buat atur keuangan sehari-hari. Awalnya aku ragu, tapi ternyata gampang banget dipakai dan bikin aku lebih disiplin nabung. Lihat deh, ini tampilan aplikasinya yang simpel dan jelas banget. Aku suka banget fitur pengingat tagihan yang bikin aku nggak pernah telat bayar. Kalau kamu juga pengen keuangan lebih rapi tanpa ribet, coba deh SOLID. Link ada di bio ya!",
+  "creative_intent": "Membagikan pengalaman jujur menggunakan aplikasi SOLID dengan gaya natural dan relatable untuk menarik pengguna baru di TikTok.",
+  "source_model": "gpt-4.1-mini",
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "order": 1,
+      "text": "Hai, aku Stacy! Aku mau cerita nih soal aplikasi SOLID yang aku pakai buat atur keuangan sehari-hari.",
+      "intent": "hook",
+      "emphasis_words": [
+        "sehari-hari",
+        "aplikasi",
+        "keuangan"
+      ],
+      "pause_after_ms": 300,
+      "estimated_duration_sec": 5.0,
+      "start_sec": 0.0,
+      "end_sec": 5.0
+    },
+    {
+      "beat_id": "beat_02",
+      "order": 2,
+      "text": "Awalnya aku ragu, tapi ternyata gampang banget dipakai dan bikin aku lebih disiplin nabung.",
+      "intent": "pain_point",
+      "emphasis_words": [
+        "disiplin",
+        "ternyata",
+        "Awalnya"
+      ],
+      "pause_after_ms": 300,
+      "estimated_duration_sec": 6.0,
+      "start_sec": 5.0,
+      "end_sec": 11.0
+    },
+    {
+      "beat_id": "beat_03",
+      "order": 3,
+      "text": "Lihat deh, ini tampilan aplikasinya yang simpel dan jelas banget.",
+      "intent": "solution",
+      "emphasis_words": [
+        "aplikasinya",
+        "tampilan",
+        "banget"
+      ],
+      "pause_after_ms": 300,
+      "estimated_duration_sec": 6.0,
+      "start_sec": 11.0,
+      "end_sec": 17.0
+    },
+    {
+      "beat_id": "beat_04",
+      "order": 4,
+      "text": "Aku suka banget fitur pengingat tagihan yang bikin aku nggak pernah telat bayar.",
+      "intent": "proof",
+      "emphasis_words": [
+        "pengingat",
+        "tagihan",
+        "banget"
+      ],
+      "pause_after_ms": 300,
+      "estimated_duration_sec": 6.0,
+      "start_sec": 17.0,
+      "end_sec": 23.0
+    },
+    {
+      "beat_id": "beat_05",
+      "order": 5,
+      "text": "Kalau kamu juga pengen keuangan lebih rapi tanpa ribet, coba deh SOLID. Link ada di bio ya!",
+      "intent": "cta",
+      "emphasis_words": [
+        "keuangan",
+        "pengen",
+        "Kalau"
+      ],
+      "pause_after_ms": 450,
+      "estimated_duration_sec": 7.0,
+      "start_sec": 23.0,
+      "end_sec": 30.0
+    }
+  ],
+  "total_estimated_duration_sec": 30.0
+}

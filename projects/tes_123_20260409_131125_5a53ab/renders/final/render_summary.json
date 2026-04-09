@@ -1,0 +1,16 @@
+{
+  "project_id": "tes_123_20260409_131125_5a53ab",
+  "provider": "local_pipeline",
+  "video_path": "F:\\VIDEO ENGINE\\projects\\tes_123_20260409_131125_5a53ab\\renders\\final\\tes_123_20260409_131125_5a53ab.mp4",
+  "duration_sec": 56.85,
+  "fps": 24,
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "voice": "id-ID-GadisNeural",
+  "audio_path": null,
+  "subtitle_path": "F:\\VIDEO ENGINE\\projects\\tes_123_20260409_131125_5a53ab\\renders\\audio\\subtitle_plan_resolved.json",
+  "video_download_url": "/api/projects/tes_123_20260409_131125_5a53ab/video",
+  "audio_download_url": null
+}
