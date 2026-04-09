@@ -1,0 +1,11 @@
+{
+  "project_id": "testing_20260408_114459_bdabbe",
+  "video_path": "C:\\laragon\\www\\Video-Engine-\\projects\\testing_20260408_114459_bdabbe\\renders\\final\\testing_20260408_114459_bdabbe.mp4",
+  "duration_sec": 56.74,
+  "fps": 24,
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "voice": "id-ID-GadisNeural"
+}

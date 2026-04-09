@@ -1,0 +1,133 @@
+{
+  "image_jobs": [
+    {
+      "shot_id": "scene_01_shot_01",
+      "mode": "anchor_image",
+      "output_path": "renders/images/scene_01_shot_01_v1.png"
+    },
+    {
+      "shot_id": "scene_01_shot_02",
+      "mode": "anchor_image",
+      "output_path": "renders/images/scene_01_shot_02_v1.png"
+    },
+    {
+      "shot_id": "scene_02_shot_01",
+      "mode": "anchor_image",
+      "output_path": "renders/images/scene_02_shot_01_v1.png"
+    },
+    {
+      "shot_id": "scene_02_shot_02",
+      "mode": "anchor_image",
+      "output_path": "renders/images/scene_02_shot_02_v1.png"
+    },
+    {
+      "shot_id": "scene_03_shot_01",
+      "mode": "anchor_image",
+      "output_path": "renders/images/scene_03_shot_01_v1.png"
+    },
+    {
+      "shot_id": "scene_03_shot_02",
+      "mode": "anchor_image",
+      "output_path": "renders/images/scene_03_shot_02_v1.png"
+    },
+    {
+      "shot_id": "scene_04_shot_01",
+      "mode": "anchor_image",
+      "output_path": "renders/images/scene_04_shot_01_v1.png"
+    },
+    {
+      "shot_id": "scene_04_shot_02",
+      "mode": "anchor_image",
+      "output_path": "renders/images/scene_04_shot_02_v1.png"
+    },
+    {
+      "shot_id": "scene_05_shot_01",
+      "mode": "anchor_image",
+      "output_path": "renders/images/scene_05_shot_01_v1.png"
+    },
+    {
+      "shot_id": "scene_05_shot_02",
+      "mode": "anchor_image",
+      "output_path": "renders/images/scene_05_shot_02_v1.png"
+    },
+    {
+      "shot_id": "scene_06_shot_01",
+      "mode": "anchor_image",
+      "output_path": "renders/images/scene_06_shot_01_v1.png"
+    },
+    {
+      "shot_id": "scene_06_shot_02",
+      "mode": "anchor_image",
+      "output_path": "renders/images/scene_06_shot_02_v1.png"
+    }
+  ],
+  "video_jobs": [
+    {
+      "shot_id": "scene_01_shot_01",
+      "mode": "image_to_video",
+      "output_path": "renders/clips/scene_01_shot_01_v1.mp4"
+    },
+    {
+      "shot_id": "scene_01_shot_02",
+      "mode": "text_or_image_to_video",
+      "output_path": "renders/clips/scene_01_shot_02_v1.mp4"
+    },
+    {
+      "shot_id": "scene_02_shot_01",
+      "mode": "image_to_video",
+      "output_path": "renders/clips/scene_02_shot_01_v1.mp4"
+    },
+    {
+      "shot_id": "scene_02_shot_02",
+      "mode": "text_or_image_to_video",
+      "output_path": "renders/clips/scene_02_shot_02_v1.mp4"
+    },
+    {
+      "shot_id": "scene_03_shot_01",
+      "mode": "image_to_video",
+      "output_path": "renders/clips/scene_03_shot_01_v1.mp4"
+    },
+    {
+      "shot_id": "scene_03_shot_02",
+      "mode": "text_or_image_to_video",
+      "output_path": "renders/clips/scene_03_shot_02_v1.mp4"
+    },
+    {
+      "shot_id": "scene_04_shot_01",
+      "mode": "image_to_video",
+      "output_path": "renders/clips/scene_04_shot_01_v1.mp4"
+    },
+    {
+      "shot_id": "scene_04_shot_02",
+      "mode": "text_or_image_to_video",
+      "output_path": "renders/clips/scene_04_shot_02_v1.mp4"
+    },
+    {
+      "shot_id": "scene_05_shot_01",
+      "mode": "image_to_video",
+      "output_path": "renders/clips/scene_05_shot_01_v1.mp4"
+    },
+    {
+      "shot_id": "scene_05_shot_02",
+      "mode": "text_or_image_to_video",
+      "output_path": "renders/clips/scene_05_shot_02_v1.mp4"
+    },
+    {
+      "shot_id": "scene_06_shot_01",
+      "mode": "image_to_video",
+      "output_path": "renders/clips/scene_06_shot_01_v1.mp4"
+    },
+    {
+      "shot_id": "scene_06_shot_02",
+      "mode": "text_or_image_to_video",
+      "output_path": "renders/clips/scene_06_shot_02_v1.mp4"
+    }
+  ],
+  "audio_jobs": [
+    {
+      "voice_id": "voice_female_warm_id_01",
+      "mode": "tts",
+      "output_path": "renders/audio/voiceover_v1.wav"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "voice_id": "voice_female_warm_id_01",
+  "voice_profile": {
+    "label": "Warm Female Indonesian VO",
+    "language": "id-ID",
+    "tone": "warm, confident, creator-style",
+    "delivery": "clear spoken Indonesian with social ad pacing"
+  },
+  "speech_timing": [
+    {
+      "beat_id": "beat_01",
+      "emotion": "energetic",
+      "pace": "fast",
+      "pause_after_ms": 300,
+      "emphasis_words": [
+        "buatkan",
+        "iklan",
+        "Kalau"
+      ]
+    },
+    {
+      "beat_id": "beat_02",
+      "emotion": "energetic",
+      "pace": "fast",
+      "pause_after_ms": 300,
+      "emphasis_words": [
+        "produksi",
+        "workflow",
+        "dengan"
+      ]
+    },
+    {
+      "beat_id": "beat_03",
+      "emotion": "assured",
+      "pace": "medium",
+      "pause_after_ms": 300,
+      "emphasis_words": [
+        "kehabisan",
+        "marketing",
+        "sinkronin"
+      ]
+    },
+    {
+      "beat_id": "beat_04",
+      "emotion": "assured",
+      "pace": "medium",
+      "pause_after_ms": 300,
+      "emphasis_words": [
+        "menyiapkan",
+        "dirangkai",
+        "konsisten"
+      ]
+    },
+    {
+      "beat_id": "beat_05",
+      "emotion": "assured",
+      "pace": "medium",
+      "pause_after_ms": 300,
+      "emphasis_words": [
+        "konsisten",
+        "karakter",
+        "creator"
+      ]
+    },
+    {
+      "beat_id": "beat_06",
+      "emotion": "encouraging",
+      "pace": "medium_slow",
+      "pause_after_ms": 450,
+      "emphasis_words": [
+        "diteruskan",
+        "generator",
+        "campaign"
+      ]
+    }
+  ],
+  "subtitle_plan": [
+    {
+      "beat_id": "beat_01",
+      "scene_id": "scene_01",
+      "start_sec": 0.0,
+      "end_sec": 1.8,
+      "text": "Kalau buatkan video iklan sgb mini."
+    },
+    {
+      "beat_id": "beat_02",
+      "scene_id": "scene_02",
+      "start_sec": 1.8,
+      "end_sec": 5.6,
+      "text": "host talent: kresno, kenapa masih produksi konten dengan workflow manual yang makan waktu?"
+    },
+    {
+      "beat_id": "beat_03",
+      "scene_id": "scene_03",
+      "start_sec": 5.6,
+      "end_sec": 11.5,
+      "text": "Tim marketing sering kehabisan waktu karena harus nulis script, syuting host, revisi visual, lalu sinkronin voice over satu per satu."
+    },
+    {
+      "beat_id": "beat_04",
+      "scene_id": "scene_04",
+      "start_sec": 11.5,
+      "end_sec": 18.6,
+      "text": "Sekarang semuanya bisa dirangkai dari satu prompt: sistem menyusun script, memecah jadi scene, bikin brief visual, dan menyiapkan prompt image serta video yang konsisten."
+    },
+    {
+      "beat_id": "beat_05",
+      "scene_id": "scene_05",
+      "start_sec": 18.6,
+      "end_sec": 24.2,
+      "text": "Asset karakter, style, dan brand rules dijaga tetap konsisten supaya setiap scene tetap terasa seperti satu creator yang sama."
+    },
+    {
+      "beat_id": "beat_06",
+      "scene_id": "scene_06",
+      "start_sec": 24.2,
+      "end_sec": 30.0,
+      "text": "Tinggal masukkan brief campaign, lalu engine ini siapkan materi produksi yang siap diteruskan ke generator image, video, dan voice over."
+    }
+  ],
+  "estimated_total_duration_sec": 30.0
+}

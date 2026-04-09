@@ -1,0 +1,238 @@
+[
+  {
+    "shot_id": "scene_01_shot_01",
+    "scene_id": "scene_01",
+    "intent": "hook",
+    "shot_role": "primary_delivery",
+    "shot_type": "talking_head_phone_style",
+    "duration_sec": 1.8,
+    "narration_text": "Kalau buatkan iklan tiktok sdb .",
+    "required_assets": [
+      "char_host_stacy_front"
+    ],
+    "optional_assets": [],
+    "environment": "modern creator home office",
+    "framing": "medium close up vertical",
+    "camera_motion": "subtle handheld push-in",
+    "style": "style_ugc_clean_high_trust",
+    "edit_notes": "Keep the first 0.5 second extremely clear for scroll stop."
+  },
+  {
+    "shot_id": "scene_01_shot_02",
+    "scene_id": "scene_01",
+    "intent": "hook",
+    "shot_role": "supporting_visual",
+    "shot_type": "reaction_closeup",
+    "duration_sec": 1.4,
+    "narration_text": "Kalau buatkan iklan tiktok sdb .",
+    "required_assets": [
+      "char_host_stacy_front"
+    ],
+    "optional_assets": [
+      "brand_logo_placeholder"
+    ],
+    "environment": "neutral creator backdrop",
+    "framing": "medium vertical",
+    "camera_motion": "minimal face motion for a strong hold frame",
+    "style": "style_ugc_clean_high_trust",
+    "edit_notes": "Use as cutaway or support clip with a strong first frame."
+  },
+  {
+    "shot_id": "scene_02_shot_01",
+    "scene_id": "scene_02",
+    "intent": "hook",
+    "shot_role": "primary_delivery",
+    "shot_type": "talking_head_phone_style",
+    "duration_sec": 2.7,
+    "narration_text": "host talent: kresno, kenapa masih produksi konten dengan workflow manual yang makan waktu?",
+    "required_assets": [
+      "char_host_stacy_front"
+    ],
+    "optional_assets": [],
+    "environment": "modern creator home office",
+    "framing": "medium close up vertical",
+    "camera_motion": "subtle handheld push-in",
+    "style": "style_ugc_clean_high_trust",
+    "edit_notes": "Keep the first 0.5 second extremely clear for scroll stop."
+  },
+  {
+    "shot_id": "scene_02_shot_02",
+    "scene_id": "scene_02",
+    "intent": "hook",
+    "shot_role": "supporting_visual",
+    "shot_type": "reaction_closeup",
+    "duration_sec": 1.4,
+    "narration_text": "host talent: kresno, kenapa masih produksi konten dengan workflow manual yang makan waktu?",
+    "required_assets": [
+      "char_host_stacy_front"
+    ],
+    "optional_assets": [
+      "brand_logo_placeholder"
+    ],
+    "environment": "neutral creator backdrop",
+    "framing": "medium vertical",
+    "camera_motion": "minimal face motion for a strong hold frame",
+    "style": "style_ugc_clean_high_trust",
+    "edit_notes": "Use as cutaway or support clip with a strong first frame."
+  },
+  {
+    "shot_id": "scene_03_shot_01",
+    "scene_id": "scene_03",
+    "intent": "proof",
+    "shot_role": "primary_delivery",
+    "shot_type": "creator_explainer_with_cutaways",
+    "duration_sec": 4.1,
+    "narration_text": "Tim marketing sering kehabisan waktu karena harus nulis script, syuting host, revisi visual, lalu sinkronin voice over satu per satu.",
+    "required_assets": [
+      "char_host_stacy_front"
+    ],
+    "optional_assets": [
+      "device_phone_generic_black_01"
+    ],
+    "environment": "organized content production desk",
+    "framing": "vertical 9:16",
+    "camera_motion": "controlled handheld micro-movement",
+    "style": "style_ugc_clean_high_trust",
+    "edit_notes": "Use a quick support cutaway for process credibility."
+  },
+  {
+    "shot_id": "scene_03_shot_02",
+    "scene_id": "scene_03",
+    "intent": "proof",
+    "shot_role": "supporting_visual",
+    "shot_type": "before_after_process_broll",
+    "duration_sec": 1.8,
+    "narration_text": "Tim marketing sering kehabisan waktu karena harus nulis script, syuting host, revisi visual, lalu sinkronin voice over satu per satu.",
+    "required_assets": [
+      "device_phone_generic_black_01"
+    ],
+    "optional_assets": [
+      "brand_logo_placeholder"
+    ],
+    "environment": "consistent branded desk setup",
+    "framing": "close up vertical",
+    "camera_motion": "clean product and interface reveal",
+    "style": "style_ugc_clean_high_trust",
+    "edit_notes": "Use as cutaway or support clip with a strong first frame."
+  },
+  {
+    "shot_id": "scene_04_shot_01",
+    "scene_id": "scene_04",
+    "intent": "proof",
+    "shot_role": "primary_delivery",
+    "shot_type": "creator_explainer_with_cutaways",
+    "duration_sec": 5.0,
+    "narration_text": "Sekarang semuanya bisa dirangkai dari satu prompt: sistem menyusun script, memecah jadi scene, bikin brief visual, dan menyiapkan prompt image serta video yang konsisten.",
+    "required_assets": [
+      "char_host_stacy_front"
+    ],
+    "optional_assets": [
+      "device_phone_generic_black_01"
+    ],
+    "environment": "organized content production desk",
+    "framing": "vertical 9:16",
+    "camera_motion": "controlled handheld micro-movement",
+    "style": "style_ugc_clean_high_trust",
+    "edit_notes": "Use a quick support cutaway for process credibility."
+  },
+  {
+    "shot_id": "scene_04_shot_02",
+    "scene_id": "scene_04",
+    "intent": "proof",
+    "shot_role": "supporting_visual",
+    "shot_type": "before_after_process_broll",
+    "duration_sec": 2.1,
+    "narration_text": "Sekarang semuanya bisa dirangkai dari satu prompt: sistem menyusun script, memecah jadi scene, bikin brief visual, dan menyiapkan prompt image serta video yang konsisten.",
+    "required_assets": [
+      "device_phone_generic_black_01"
+    ],
+    "optional_assets": [
+      "brand_logo_placeholder"
+    ],
+    "environment": "consistent branded desk setup",
+    "framing": "close up vertical",
+    "camera_motion": "clean product and interface reveal",
+    "style": "style_ugc_clean_high_trust",
+    "edit_notes": "Use as cutaway or support clip with a strong first frame."
+  },
+  {
+    "shot_id": "scene_05_shot_01",
+    "scene_id": "scene_05",
+    "intent": "proof",
+    "shot_role": "primary_delivery",
+    "shot_type": "creator_explainer_with_cutaways",
+    "duration_sec": 3.9,
+    "narration_text": "Asset karakter, style, dan brand rules dijaga tetap konsisten supaya setiap scene tetap terasa seperti satu creator yang sama.",
+    "required_assets": [
+      "char_host_stacy_front"
+    ],
+    "optional_assets": [
+      "device_phone_generic_black_01"
+    ],
+    "environment": "organized content production desk",
+    "framing": "vertical 9:16",
+    "camera_motion": "controlled handheld micro-movement",
+    "style": "style_ugc_clean_high_trust",
+    "edit_notes": "Use a quick support cutaway for process credibility."
+  },
+  {
+    "shot_id": "scene_05_shot_02",
+    "scene_id": "scene_05",
+    "intent": "proof",
+    "shot_role": "supporting_visual",
+    "shot_type": "before_after_process_broll",
+    "duration_sec": 1.7,
+    "narration_text": "Asset karakter, style, dan brand rules dijaga tetap konsisten supaya setiap scene tetap terasa seperti satu creator yang sama.",
+    "required_assets": [
+      "device_phone_generic_black_01"
+    ],
+    "optional_assets": [
+      "brand_logo_placeholder"
+    ],
+    "environment": "consistent branded desk setup",
+    "framing": "close up vertical",
+    "camera_motion": "clean product and interface reveal",
+    "style": "style_ugc_clean_high_trust",
+    "edit_notes": "Use as cutaway or support clip with a strong first frame."
+  },
+  {
+    "shot_id": "scene_06_shot_01",
+    "scene_id": "scene_06",
+    "intent": "cta",
+    "shot_role": "primary_delivery",
+    "shot_type": "direct_to_camera_cta",
+    "duration_sec": 4.1,
+    "narration_text": "Tinggal masukkan brief campaign, lalu engine ini siapkan materi produksi yang siap diteruskan ke generator image, video, dan voice over.",
+    "required_assets": [
+      "char_host_stacy_front"
+    ],
+    "optional_assets": [
+      "device_phone_generic_black_01"
+    ],
+    "environment": "bright creator studio corner",
+    "framing": "medium close up vertical",
+    "camera_motion": "gentle push-in toward the final line",
+    "style": "style_ugc_clean_high_trust",
+    "edit_notes": "Reserve safe space for end-card or CTA overlay."
+  },
+  {
+    "shot_id": "scene_06_shot_02",
+    "scene_id": "scene_06",
+    "intent": "cta",
+    "shot_role": "supporting_visual",
+    "shot_type": "logo_endframe_with_host",
+    "duration_sec": 1.7,
+    "narration_text": "Tinggal masukkan brief campaign, lalu engine ini siapkan materi produksi yang siap diteruskan ke generator image, video, dan voice over.",
+    "required_assets": [
+      "device_phone_generic_black_01"
+    ],
+    "optional_assets": [
+      "brand_logo_placeholder"
+    ],
+    "environment": "clean branded background with caption-safe space",
+    "framing": "medium vertical",
+    "camera_motion": "light logo reveal and settle",
+    "style": "style_ugc_clean_high_trust",
+    "edit_notes": "Use as cutaway or support clip with a strong first frame."
+  }
+]

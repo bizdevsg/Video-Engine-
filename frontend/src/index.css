@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 36 100% 98%;
+    --foreground: 204 52% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 204 52% 12%;
+    --primary: 198 79% 37%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 45 85% 92%;
+    --secondary-foreground: 195 69% 23%;
+    --muted: 50 80% 95%;
+    --muted-foreground: 206 24% 38%;
+    --accent: 14 92% 61%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 36 51% 86%;
+    --input: 36 51% 86%;
+    --ring: 198 79% 37%;
+    --radius: 0.85rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply min-h-screen bg-background font-body text-foreground antialiased;
+    background-image: radial-gradient(circle at 5% 10%, #ffd886 0%, transparent 35%),
+      radial-gradient(circle at 80% 0%, #b5f3ff 0%, transparent 30%),
+      linear-gradient(120deg, #fffdf7 0%, #fff6e6 45%, #fffaf1 100%);
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "shot_id": "scene_01_shot_01",
+    "scene_id": "scene_01",
+    "prompt": "A confident young female UGC creator, front-facing, realistic styling, suitable as the main host identity reference, speaking directly to camera with a stopping-the-scroll expression, no extra props, in modern creator home office, medium close up vertical, natural daylight with clean contrast, realistic UGC creator ad style, modern social media aesthetic, clean trustworthy conversion-focused composition, support narration meaning: Kalau buatkan iklan tiktok sdb ., strong first frame, brand-safe composition, clean background, identity consistency.",
+    "negative_prompt": "no extra fingers, no distorted face, no fake logo, no unreadable UI, no chaotic camera movement, no cinematic over-stylization, dramatic costume changes, different face identity"
+  },
+  {
+    "shot_id": "scene_01_shot_02",
+    "scene_id": "scene_01",
+    "prompt": "A confident young female UGC creator, front-facing, realistic styling, suitable as the main host identity reference, holding a scroll-stopping expression for a strong cover frame, Temporary brand logo placeholder for planning and overlay instructions before real logo assets are added, in neutral creator backdrop, medium vertical, natural daylight with clean contrast, realistic UGC creator ad style, modern social media aesthetic, clean trustworthy conversion-focused composition, support narration meaning: Kalau buatkan iklan tiktok sdb ., strong first frame, brand-safe composition, clean background, identity consistency.",
+    "negative_prompt": "no extra fingers, no distorted face, no fake logo, no unreadable UI, no chaotic camera movement, no cinematic over-stylization, dramatic costume changes, different face identity, fake unreadable logo, distorted logo proportions"
+  },
+  {
+    "shot_id": "scene_02_shot_01",
+    "scene_id": "scene_02",
+    "prompt": "A confident young female UGC creator, front-facing, realistic styling, suitable as the main host identity reference, speaking directly to camera with a stopping-the-scroll expression, no extra props, in modern creator home office, medium close up vertical, natural daylight with clean contrast, realistic UGC creator ad style, modern social media aesthetic, clean trustworthy conversion-focused composition, support narration meaning: host talent: kresno, kenapa masih produksi konten dengan workflow manual yang makan waktu?, strong first frame, brand-safe composition, clean background, identity consistency.",
+    "negative_prompt": "no extra fingers, no distorted face, no fake logo, no unreadable UI, no chaotic camera movement, no cinematic over-stylization, dramatic costume changes, different face identity"
+  },
+  {
+    "shot_id": "scene_02_shot_02",
+    "scene_id": "scene_02",
+    "prompt": "A confident young female UGC creator, front-facing, realistic styling, suitable as the main host identity reference, holding a scroll-stopping expression for a strong cover frame, Temporary brand logo placeholder for planning and overlay instructions before real logo assets are added, in neutral creator backdrop, medium vertical, natural daylight with clean contrast, realistic UGC creator ad style, modern social media aesthetic, clean trustworthy conversion-focused composition, support narration meaning: host talent: kresno, kenapa masih produksi konten dengan workflow manual yang makan waktu?, strong first frame, brand-safe composition, clean background, identity consistency.",
+    "negative_prompt": "no extra fingers, no distorted face, no fake logo, no unreadable UI, no chaotic camera movement, no cinematic over-stylization, dramatic costume changes, different face identity, fake unreadable logo, distorted logo proportions"
+  },
+  {
+    "shot_id": "scene_03_shot_01",
+    "scene_id": "scene_03",
+    "prompt": "A confident young female UGC creator, front-facing, realistic styling, suitable as the main host identity reference, demonstrating consistency across script, visuals, and voice, A black smartphone used as a required prop placeholder until a dedicated device pack is added, in organized content production desk, vertical 9:16, natural daylight with clean contrast, realistic UGC creator ad style, modern social media aesthetic, clean trustworthy conversion-focused composition, support narration meaning: Tim marketing sering kehabisan waktu karena harus nulis script, syuting host, revisi visual, lalu sinkronin voice over satu per satu., strong first frame, brand-safe composition, clean background, identity consistency.",
+    "negative_prompt": "no extra fingers, no distorted face, no fake logo, no unreadable UI, no chaotic camera movement, no cinematic over-stylization, dramatic costume changes, different face identity, tablet proportions, deformed phone"
+  },
+  {
+    "shot_id": "scene_03_shot_02",
+    "scene_id": "scene_03",
+    "prompt": "a confident UGC creator, showing consistent assets and process continuity in support b-roll, A black smartphone used as a required prop placeholder until a dedicated device pack is added, Temporary brand logo placeholder for planning and overlay instructions before real logo assets are added, in consistent branded desk setup, close up vertical, natural daylight with clean contrast, realistic UGC creator ad style, modern social media aesthetic, clean trustworthy conversion-focused composition, support narration meaning: Tim marketing sering kehabisan waktu karena harus nulis script, syuting host, revisi visual, lalu sinkronin voice over satu per satu., strong first frame, brand-safe composition, clean background, identity consistency.",
+    "negative_prompt": "no extra fingers, no distorted face, no fake logo, no unreadable UI, no chaotic camera movement, no cinematic over-stylization, tablet proportions, deformed phone, fake unreadable logo, distorted logo proportions"
+  },
+  {
+    "shot_id": "scene_04_shot_01",
+    "scene_id": "scene_04",
+    "prompt": "A confident young female UGC creator, front-facing, realistic styling, suitable as the main host identity reference, demonstrating consistency across script, visuals, and voice, A black smartphone used as a required prop placeholder until a dedicated device pack is added, in organized content production desk, vertical 9:16, natural daylight with clean contrast, realistic UGC creator ad style, modern social media aesthetic, clean trustworthy conversion-focused composition, support narration meaning: Sekarang semuanya bisa dirangkai dari satu prompt: sistem menyusun script, memecah jadi scene, bikin brief visual, dan menyiapkan prompt image serta video yang konsisten., strong first frame, brand-safe composition, clean background, identity consistency.",
+    "negative_prompt": "no extra fingers, no distorted face, no fake logo, no unreadable UI, no chaotic camera movement, no cinematic over-stylization, dramatic costume changes, different face identity, tablet proportions, deformed phone"
+  },
+  {
+    "shot_id": "scene_04_shot_02",
+    "scene_id": "scene_04",
+    "prompt": "a confident UGC creator, showing consistent assets and process continuity in support b-roll, A black smartphone used as a required prop placeholder until a dedicated device pack is added, Temporary brand logo placeholder for planning and overlay instructions before real logo assets are added, in consistent branded desk setup, close up vertical, natural daylight with clean contrast, realistic UGC creator ad style, modern social media aesthetic, clean trustworthy conversion-focused composition, support narration meaning: Sekarang semuanya bisa dirangkai dari satu prompt: sistem menyusun script, memecah jadi scene, bikin brief visual, dan menyiapkan prompt image serta video yang konsisten., strong first frame, brand-safe composition, clean background, identity consistency.",
+    "negative_prompt": "no extra fingers, no distorted face, no fake logo, no unreadable UI, no chaotic camera movement, no cinematic over-stylization, tablet proportions, deformed phone, fake unreadable logo, distorted logo proportions"
+  },
+  {
+    "shot_id": "scene_05_shot_01",
+    "scene_id": "scene_05",
+    "prompt": "A confident young female UGC creator, front-facing, realistic styling, suitable as the main host identity reference, demonstrating consistency across script, visuals, and voice, A black smartphone used as a required prop placeholder until a dedicated device pack is added, in organized content production desk, vertical 9:16, natural daylight with clean contrast, realistic UGC creator ad style, modern social media aesthetic, clean trustworthy conversion-focused composition, support narration meaning: Asset karakter, style, dan brand rules dijaga tetap konsisten supaya setiap scene tetap terasa seperti satu creator yang sama., strong first frame, brand-safe composition, clean background, identity consistency.",
+    "negative_prompt": "no extra fingers, no distorted face, no fake logo, no unreadable UI, no chaotic camera movement, no cinematic over-stylization, dramatic costume changes, different face identity, tablet proportions, deformed phone"
+  },
+  {
+    "shot_id": "scene_05_shot_02",
+    "scene_id": "scene_05",
+    "prompt": "a confident UGC creator, showing consistent assets and process continuity in support b-roll, A black smartphone used as a required prop placeholder until a dedicated device pack is added, Temporary brand logo placeholder for planning and overlay instructions before real logo assets are added, in consistent branded desk setup, close up vertical, natural daylight with clean contrast, realistic UGC creator ad style, modern social media aesthetic, clean trustworthy conversion-focused composition, support narration meaning: Asset karakter, style, dan brand rules dijaga tetap konsisten supaya setiap scene tetap terasa seperti satu creator yang sama., strong first frame, brand-safe composition, clean background, identity consistency.",
+    "negative_prompt": "no extra fingers, no distorted face, no fake logo, no unreadable UI, no chaotic camera movement, no cinematic over-stylization, tablet proportions, deformed phone, fake unreadable logo, distorted logo proportions"
+  },
+  {
+    "shot_id": "scene_06_shot_01",
+    "scene_id": "scene_06",
+    "prompt": "A confident young female UGC creator, front-facing, realistic styling, suitable as the main host identity reference, delivering a clear invitation to try the system, A black smartphone used as a required prop placeholder until a dedicated device pack is added, in bright creator studio corner, medium close up vertical, natural daylight with clean contrast, realistic UGC creator ad style, modern social media aesthetic, clean trustworthy conversion-focused composition, support narration meaning: Tinggal masukkan brief campaign, lalu engine ini siapkan materi produksi yang siap diteruskan ke generator image, video, dan voice over., strong first frame, brand-safe composition, clean background, identity consistency.",
+    "negative_prompt": "no extra fingers, no distorted face, no fake logo, no unreadable UI, no chaotic camera movement, no cinematic over-stylization, dramatic costume changes, different face identity, tablet proportions, deformed phone"
+  },
+  {
+    "shot_id": "scene_06_shot_02",
+    "scene_id": "scene_06",
+    "prompt": "a confident UGC creator, supporting the final invitation with branded closing visuals, A black smartphone used as a required prop placeholder until a dedicated device pack is added, Temporary brand logo placeholder for planning and overlay instructions before real logo assets are added, in clean branded background with caption-safe space, medium vertical, natural daylight with clean contrast, realistic UGC creator ad style, modern social media aesthetic, clean trustworthy conversion-focused composition, support narration meaning: Tinggal masukkan brief campaign, lalu engine ini siapkan materi produksi yang siap diteruskan ke generator image, video, dan voice over., strong first frame, brand-safe composition, clean background, identity consistency.",
+    "negative_prompt": "no extra fingers, no distorted face, no fake logo, no unreadable UI, no chaotic camera movement, no cinematic over-stylization, tablet proportions, deformed phone, fake unreadable logo, distorted logo proportions"
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "shot_id": "scene_01_shot_01",
+    "scene_id": "scene_01",
+    "subtitle_style": "high-contrast social captions with keyword emphasis",
+    "logo_behavior": "show when logo asset is present",
+    "transition_hint": "straight cut with speech continuity",
+    "notes": "Keep the first 0.5 second extremely clear for scroll stop."
+  },
+  {
+    "shot_id": "scene_01_shot_02",
+    "scene_id": "scene_01",
+    "subtitle_style": "high-contrast social captions with keyword emphasis",
+    "logo_behavior": "show when logo asset is present",
+    "transition_hint": "straight cut with speech continuity",
+    "notes": "Use as cutaway or support clip with a strong first frame."
+  },
+  {
+    "shot_id": "scene_02_shot_01",
+    "scene_id": "scene_02",
+    "subtitle_style": "high-contrast social captions with keyword emphasis",
+    "logo_behavior": "show when logo asset is present",
+    "transition_hint": "straight cut with speech continuity",
+    "notes": "Keep the first 0.5 second extremely clear for scroll stop."
+  },
+  {
+    "shot_id": "scene_02_shot_02",
+    "scene_id": "scene_02",
+    "subtitle_style": "high-contrast social captions with keyword emphasis",
+    "logo_behavior": "show when logo asset is present",
+    "transition_hint": "straight cut with speech continuity",
+    "notes": "Use as cutaway or support clip with a strong first frame."
+  },
+  {
+    "shot_id": "scene_03_shot_01",
+    "scene_id": "scene_03",
+    "subtitle_style": "high-contrast social captions with keyword emphasis",
+    "logo_behavior": "show when logo asset is present",
+    "transition_hint": "straight cut with speech continuity",
+    "notes": "Use a quick support cutaway for process credibility."
+  },
+  {
+    "shot_id": "scene_03_shot_02",
+    "scene_id": "scene_03",
+    "subtitle_style": "high-contrast social captions with keyword emphasis",
+    "logo_behavior": "show when logo asset is present",
+    "transition_hint": "straight cut with speech continuity",
+    "notes": "Use as cutaway or support clip with a strong first frame."
+  },
+  {
+    "shot_id": "scene_04_shot_01",
+    "scene_id": "scene_04",
+    "subtitle_style": "high-contrast social captions with keyword emphasis",
+    "logo_behavior": "show when logo asset is present",
+    "transition_hint": "straight cut with speech continuity",
+    "notes": "Use a quick support cutaway for process credibility."
+  },
+  {
+    "shot_id": "scene_04_shot_02",
+    "scene_id": "scene_04",
+    "subtitle_style": "high-contrast social captions with keyword emphasis",
+    "logo_behavior": "show when logo asset is present",
+    "transition_hint": "straight cut with speech continuity",
+    "notes": "Use as cutaway or support clip with a strong first frame."
+  },
+  {
+    "shot_id": "scene_05_shot_01",
+    "scene_id": "scene_05",
+    "subtitle_style": "high-contrast social captions with keyword emphasis",
+    "logo_behavior": "show when logo asset is present",
+    "transition_hint": "straight cut with speech continuity",
+    "notes": "Use a quick support cutaway for process credibility."
+  },
+  {
+    "shot_id": "scene_05_shot_02",
+    "scene_id": "scene_05",
+    "subtitle_style": "high-contrast social captions with keyword emphasis",
+    "logo_behavior": "show when logo asset is present",
+    "transition_hint": "straight cut with speech continuity",
+    "notes": "Use as cutaway or support clip with a strong first frame."
+  },
+  {
+    "shot_id": "scene_06_shot_01",
+    "scene_id": "scene_06",
+    "subtitle_style": "high-contrast social captions with keyword emphasis",
+    "logo_behavior": "show when logo asset is present",
+    "transition_hint": "straight cut with speech continuity",
+    "notes": "Reserve safe space for end-card or CTA overlay."
+  },
+  {
+    "shot_id": "scene_06_shot_02",
+    "scene_id": "scene_06",
+    "subtitle_style": "high-contrast social captions with keyword emphasis",
+    "logo_behavior": "show when logo asset is present",
+    "transition_hint": "straight cut with speech continuity",
+    "notes": "Use as cutaway or support clip with a strong first frame."
+  }
+]

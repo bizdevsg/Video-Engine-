@@ -1,0 +1,44 @@
+[
+  {
+    "beat_id": "beat_01",
+    "scene_id": "scene_01",
+    "start_sec": 0.0,
+    "end_sec": 4.38,
+    "text": "Kalau buatkan iklan video sgb mini dong bro ."
+  },
+  {
+    "beat_id": "beat_02",
+    "scene_id": "scene_02",
+    "start_sec": 4.38,
+    "end_sec": 11.18,
+    "text": "host talent: kresno, kenapa masih produksi konten dengan workflow manual yang makan waktu?"
+  },
+  {
+    "beat_id": "beat_03",
+    "scene_id": "scene_03",
+    "start_sec": 11.18,
+    "end_sec": 21.8,
+    "text": "Tim marketing sering kehabisan waktu karena harus nulis script, syuting host, revisi visual, lalu sinkronin voice over satu per satu."
+  },
+  {
+    "beat_id": "beat_04",
+    "scene_id": "scene_04",
+    "start_sec": 21.8,
+    "end_sec": 35.01,
+    "text": "Sekarang semuanya bisa dirangkai dari satu prompt: sistem menyusun script, memecah jadi scene, bikin brief visual, dan menyiapkan prompt image serta video yang konsisten."
+  },
+  {
+    "beat_id": "beat_05",
+    "scene_id": "scene_05",
+    "start_sec": 35.01,
+    "end_sec": 44.96,
+    "text": "Asset karakter, style, dan brand rules dijaga tetap konsisten supaya setiap scene tetap terasa seperti satu creator yang sama."
+  },
+  {
+    "beat_id": "beat_06",
+    "scene_id": "scene_06",
+    "start_sec": 44.96,
+    "end_sec": 56.74,
+    "text": "Tinggal masukkan brief campaign, lalu engine ini siapkan materi produksi yang siap diteruskan ke generator image, video, dan voice over."
+  }
+]
